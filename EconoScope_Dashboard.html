@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EconoScope — India Economic Stress Index</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+  :root {
+    --bg:       #0a0e1a;
+    --surface:  #111827;
+    --card:     #161d2e;
+    --border:   #1e2d45;
+    --accent:   #00d4aa;
+    --accent2:  #f59e0b;
+    --accent3:  #ef4444;
+    --accent4:  #6366f1;
+    --text:     #e2e8f0;
+    --muted:    #64748b;
+    --low:      #22c55e;
+    --moderate: #f59e0b;
+    --high:     #f97316;
+    --critical: #ef4444;
+    --mono:     'IBM Plex Mono', monospace;
+    --sans:     'Inter', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ─────────────────────────────────────────── */
+  .header {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0d1a2d 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .header-left { display: flex; align-items: center; gap: 16px; }
+  .logo {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--accent), var(--accent4));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .header h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+  .header h1 span { color: var(--accent); }
+  .header p  { color: var(--muted); font-size: 12px; font-family: var(--mono); }
+  .badge {
+    background: rgba(0,212,170,0.1);
+    border: 1px solid rgba(0,212,170,0.3);
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  /* ── LAYOUT ──────────────────────────────────────────── */
+  .main { padding: 24px 32px; max-width: 1400px; margin: 0 auto; }
+
+  .section-title {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* ── KPI STRIP ───────────────────────────────────────── */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--kpi-color, var(--accent));
+  }
+  .kpi-label { font-size: 10px; font-family: var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .kpi-value { font-size: 26px; font-weight: 700; font-family: var(--mono); color: var(--kpi-color, var(--accent)); }
+  .kpi-sub   { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+  /* ── CHARTS GRID ─────────────────────────────────────── */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 28px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 28px; }
+  .span-2 { grid-column: span 2; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .card-title {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-sub { font-size: 11px; color: var(--muted); margin-bottom: 16px; font-family: var(--mono); }
+
+  canvas { width: 100% !important; }
+
+  /* ── BAND PILLS ──────────────────────────────────────── */
+  .band { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; font-family: var(--mono); }
+  .band-Low      { background: rgba(34,197,94,0.15);  color: var(--low);      border: 1px solid rgba(34,197,94,0.3); }
+  .band-Moderate { background: rgba(245,158,11,0.15); color: var(--moderate); border: 1px solid rgba(245,158,11,0.3); }
+  .band-High     { background: rgba(249,115,22,0.15); color: var(--high);     border: 1px solid rgba(249,115,22,0.3); }
+  .band-Critical { background: rgba(239,68,68,0.15);  color: var(--critical); border: 1px solid rgba(239,68,68,0.3); }
+
+  /* ── ANOMALY TABLE ───────────────────────────────────── */
+  .anom-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .anom-table th { text-align: left; padding: 8px 12px; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--muted); border-bottom: 1px solid var(--border); }
+  .anom-table td { padding: 8px 12px; border-bottom: 1px solid rgba(30,45,69,0.5); }
+  .anom-table tr:hover td { background: rgba(255,255,255,0.03); }
+  .spike { color: var(--critical); font-weight: 600; }
+  .drop  { color: var(--accent);   font-weight: 600; }
+
+  /* ── CORR HEATMAP ────────────────────────────────────── */
+  .corr-wrap { overflow-x: auto; }
+  .corr-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  .corr-table th { font-family: var(--mono); font-size: 9px; padding: 4px 6px; color: var(--muted); text-align: right; }
+  .corr-table td { width: 52px; height: 32px; text-align: center; font-family: var(--mono); font-size: 10px; font-weight: 600; border: 1px solid var(--bg); border-radius: 3px; }
+  .row-label { text-align: right; font-family: var(--mono); font-size: 10px; color: var(--muted); padding-right: 8px; white-space: nowrap; }
+
+  /* ── INSIGHT BOX ─────────────────────────────────────── */
+  .insights { display: flex; flex-direction: column; gap: 10px; }
+  .insight {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .insight.warn  { border-left-color: var(--accent2); }
+  .insight.alert { border-left-color: var(--critical); }
+  .insight strong { color: var(--text); }
+
+  /* ── TECH STACK ──────────────────────────────────────── */
+  .stack-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .pill {
+    background: rgba(99,102,241,0.1);
+    border: 1px solid rgba(99,102,241,0.3);
+    color: #818cf8;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-family: var(--mono);
+  }
+
+  /* ── TABS ────────────────────────────────────────────── */
+  .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tab {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: var(--mono);
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    transition: all 0.2s;
+  }
+  .tab.active, .tab:hover {
+    background: rgba(0,212,170,0.1);
+    border-color: rgba(0,212,170,0.4);
+    color: var(--accent);
+  }
+
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  @media (max-width: 768px) {
+    .main { padding: 16px; }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .span-2 { grid-column: span 1; }
+    .header { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <div class="logo">📊</div>
+    <div>
+      <h1>Econo<span>Scope</span></h1>
+      <p>India Multi-Dimensional Economic Stress Index · 2015–2024</p>
+    </div>
+  </div>
+  <div>
+    <span class="badge">Python · SQLite · scikit-learn · pandas</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- KPI STRIP -->
+  <div class="section-title">📌 Key Metrics Snapshot (Dec 2024)</div>
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <!-- TABS for main ESS chart -->
+  <div class="section-title">📈 Economic Stress Score (ESS) — Composite Index</div>
+  <div class="card" style="margin-bottom:28px">
+    <div class="card-title">📉 ESS Timeline + 3-Month Rolling Average</div>
+    <div class="card-sub">Weighted Z-score composite: CPI(30%) · Unemployment(25%) · Fuel(20%) · Forex(15%) · Fiscal Deficit(10%) minus stabilisers</div>
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('ess','full')">Full 2015–2024</button>
+      <button class="tab" onclick="switchTab('ess','pre')">Pre-COVID 2015–2019</button>
+      <button class="tab" onclick="switchTab('ess','covid')">COVID Era 2020–2021</button>
+      <button class="tab" onclick="switchTab('ess','post')">Post-COVID 2022–2024</button>
+    </div>
+    <canvas id="essChart" height="90"></canvas>
+  </div>
+
+  <!-- GRID 2: Indicators + Band Donut -->
+  <div class="grid-2" style="margin-bottom:28px">
+    <div class="card">
+      <div class="card-title">📊 Macro Indicators Overlay</div>
+      <div class="card-sub">Normalised to 0–100 for visual comparison</div>
+      <canvas id="indicatorsChart" height="180"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">🎯 ESS Band Distribution</div>
+      <div class="card-sub">120 months classified by stress severity</div>
+      <canvas id="bandChart" height="180"></canvas>
+      <div id="bandLegend" style="margin-top:16px; display:flex; flex-wrap:wrap; gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- YOY CPI + Correlation -->
+  <div class="grid-2" style="margin-bottom:28px">
+    <div class="card">
+      <div class="card-title">📅 YoY CPI Change (%)</div>
+      <div class="card-sub">Year-over-year inflation delta via SQL self-join</div>
+      <canvas id="yoyCpiChart" height="180"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">🔥 Indicator Correlation Heatmap</div>
+      <div class="card-sub">Pearson correlation across 7 macro indicators</div>
+      <div class="corr-wrap" id="corrHeatmap"></div>
+    </div>
+  </div>
+
+  <!-- ANOMALIES -->
+  <div class="section-title">🚨 Statistical Anomaly Detection</div>
+  <div class="grid-2" style="margin-bottom:28px">
+    <div class="card">
+      <div class="card-title">⚡ Anomaly Detection (Z-score > 2.5 OR IQR outlier)</div>
+      <div class="card-sub">Hybrid Z-score + IQR method across 5 indicators</div>
+      <canvas id="anomalyBar" height="160"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">📋 Detected Anomalies Log</div>
+      <div class="card-sub">Top anomalies sorted by |Z-score|</div>
+      <div style="max-height:260px; overflow-y:auto;">
+        <table class="anom-table" id="anomTable"></table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANALYTICAL INSIGHTS -->
+  <div class="section-title">💡 Analytical Insights Engine</div>
+  <div class="grid-2" style="margin-bottom:28px">
+    <div class="card">
+      <div class="card-title">🧠 Key Findings</div>
+      <div class="card-sub">Derived from SQL aggregations + statistical analysis</div>
+      <div class="insights" id="insightsBox"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">🏛️ State Poverty Vulnerability Index</div>
+      <div class="card-sub">Top 3 high-poverty states per year (SQL RANK window fn)</div>
+      <canvas id="povertyChart" height="200"></canvas>
+    </div>
+  </div>
+
+  <!-- TECH STACK -->
+  <div class="section-title">🛠️ Technical Architecture</div>
+  <div class="card" style="margin-bottom: 28px;">
+    <div class="card-title">📦 Project Stack & Methods</div>
+    <div class="card-sub">End-to-end Python data pipeline — recruiters look here</div>
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:16px; margin-top:8px;">
+      <div>
+        <div style="font-size:11px; color:var(--accent); font-family:var(--mono); margin-bottom:8px;">DATA ENGINEERING</div>
+        <div class="stack-pills">
+          <span class="pill">pandas</span><span class="pill">numpy</span>
+          <span class="pill">SQLite3</span><span class="pill">Window Functions</span>
+          <span class="pill">CTE Queries</span><span class="pill">Self-Joins</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px; color:var(--accent); font-family:var(--mono); margin-bottom:8px;">ML / STATISTICS</div>
+        <div class="stack-pills">
+          <span class="pill">StandardScaler</span><span class="pill">Z-score</span>
+          <span class="pill">IQR Detection</span><span class="pill">scipy.stats</span>
+          <span class="pill">Composite Index</span><span class="pill">Pearson Corr</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px; color:var(--accent); font-family:var(--mono); margin-bottom:8px;">VISUALISATION</div>
+        <div class="stack-pills">
+          <span class="pill">Chart.js</span><span class="pill">SVG Heatmap</span>
+          <span class="pill">Interactive Tabs</span><span class="pill">Responsive</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px; color:var(--accent); font-family:var(--mono); margin-bottom:8px;">SQL FEATURES USED</div>
+        <div class="stack-pills">
+          <span class="pill">RANK() OVER</span><span class="pill">AVG() OVER</span>
+          <span class="pill">ROW_BETWEEN</span><span class="pill">PARTITION BY</span>
+          <span class="pill">WITH CTE</span><span class="pill">GROUP BY</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<script>
+// ══════════════════════════════════════════
+// EMBEDDED DATA (generated by Python engine)
+// ══════════════════════════════════════════
+const DATA = {"ess": [["2015-01", 12.0, "Low"], ["2015-02", 11.0, "Low"], ["2015-03", 15.6, "Low"], ["2015-04", 14.7, "Low"], ["2015-05", 7.8, "Low"], ["2015-06", 7.6, "Low"], ["2015-07", 13.7, "Low"], ["2015-08", 7.8, "Low"], ["2015-09", 16.8, "Low"], ["2015-10", 15.3, "Low"], ["2015-11", 10.9, "Low"], ["2015-12", 15.9, "Low"], ["2016-01", 21.2, "Low"], ["2016-02", 6.8, "Low"], ["2016-03", 5.3, "Low"], ["2016-04", 11.3, "Low"], ["2016-05", 15.8, "Low"], ["2016-06", 15.7, "Low"], ["2016-07", 14.9, "Low"], ["2016-08", 8.5, "Low"], ["2016-09", 17.2, "Low"], ["2016-10", 23.8, "Low"], ["2016-11", 0.0, "Low"], ["2016-12", 5.8, "Low"], ["2017-01", 13.2, "Low"], ["2017-02", 17.5, "Low"], ["2017-03", 16.2, "Low"], ["2017-04", 20.6, "Low"], ["2017-05", 16.4, "Low"], ["2017-06", 9.1, "Low"], ["2017-07", 19.1, "Low"], ["2017-08", 24.4, "Low"], ["2017-09", 21.3, "Low"], ["2017-10", 19.3, "Low"], ["2017-11", 22.2, "Low"], ["2017-12", 12.1, "Low"], ["2018-01", 18.3, "Low"], ["2018-02", 14.9, "Low"], ["2018-03", 16.4, "Low"], ["2018-04", 20.2, "Low"], ["2018-05", 14.6, "Low"], ["2018-06", 23.6, "Low"], ["2018-07", 24.9, "Low"], ["2018-08", 19.2, "Low"], ["2018-09", 17.2, "Low"], ["2018-10", 15.3, "Low"], ["2018-11", 18.2, "Low"], ["2018-12", 31.0, "Moderate"], ["2019-01", 25.9, "Moderate"], ["2019-02", 14.7, "Low"], ["2019-03", 25.8, "Moderate"], ["2019-04", 18.9, "Low"], ["2019-05", 16.4, "Low"], ["2019-06", 27.1, "Moderate"], ["2019-07", 28.8, "Moderate"], ["2019-08", 24.8, "Low"], ["2019-09", 25.9, "Moderate"], ["2019-10", 28.0, "Moderate"], ["2019-11", 28.8, "Moderate"], ["2019-12", 33.2, "Moderate"], ["2020-01", 28.8, "Moderate"], ["2020-02", 27.6, "Moderate"], ["2020-03", 26.5, "Moderate"], ["2020-04", 90.2, "Critical"], ["2020-05", 96.1, "Critical"], ["2020-06", 100.0, "Critical"], ["2020-07", 99.3, "Critical"], ["2020-08", 97.9, "Critical"], ["2020-09", 94.9, "Critical"], ["2020-10", 74.4, "High"], ["2020-11", 34.6, "Moderate"], ["2020-12", 39.3, "Moderate"], ["2021-01", 34.1, "Moderate"], ["2021-02", 38.9, "Moderate"], ["2021-03", 25.9, "Moderate"], ["2021-04", 34.4, "Moderate"], ["2021-05", 35.8, "Moderate"], ["2021-06", 25.0, "Moderate"], ["2021-07", 32.0, "Moderate"], ["2021-08", 27.4, "Moderate"], ["2021-09", 36.7, "Moderate"], ["2021-10", 37.0, "Moderate"], ["2021-11", 38.4, "Moderate"], ["2021-12", 40.8, "Moderate"], ["2022-01", 25.5, "Moderate"], ["2022-02", 33.4, "Moderate"], ["2022-03", 40.3, "Moderate"], ["2022-04", 34.4, "Moderate"], ["2022-05", 30.5, "Moderate"], ["2022-06", 37.9, "Moderate"], ["2022-07", 37.6, "Moderate"], ["2022-08", 37.5, "Moderate"], ["2022-09", 38.1, "Moderate"], ["2022-10", 42.2, "Moderate"], ["2022-11", 38.5, "Moderate"], ["2022-12", 32.4, "Moderate"], ["2023-01", 43.8, "Moderate"], ["2023-02", 38.0, "Moderate"], ["2023-03", 40.1, "Moderate"], ["2023-04", 40.1, "Moderate"], ["2023-05", 40.7, "Moderate"], ["2023-06", 34.0, "Moderate"], ["2023-07", 37.5, "Moderate"], ["2023-08", 41.1, "Moderate"], ["2023-09", 37.3, "Moderate"], ["2023-10", 44.2, "Moderate"], ["2023-11", 51.4, "High"], ["2023-12", 44.1, "Moderate"], ["2024-01", 41.4, "Moderate"], ["2024-02", 42.4, "Moderate"], ["2024-03", 37.6, "Moderate"], ["2024-04", 44.0, "Moderate"], ["2024-05", 47.8, "Moderate"], ["2024-06", 50.5, "High"], ["2024-07", 50.4, "High"], ["2024-08", 40.3, "Moderate"], ["2024-09", 44.4, "Moderate"], ["2024-10", 39.1, "Moderate"], ["2024-11", 54.2, "High"], ["2024-12", 46.9, "Moderate"]], "rolling": [["2015-01", 12.0], ["2015-02", 11.5], ["2015-03", 12.9], ["2015-04", 13.8], ["2015-05", 12.7], ["2015-06", 10.0], ["2015-07", 9.7], ["2015-08", 9.7], ["2015-09", 12.8], ["2015-10", 13.3], ["2015-11", 14.3], ["2015-12", 14.0], ["2016-01", 16.0], ["2016-02", 14.6], ["2016-03", 11.1], ["2016-04", 7.8], ["2016-05", 10.8], ["2016-06", 14.3], ["2016-07", 15.5], ["2016-08", 13.0], ["2016-09", 13.6], ["2016-10", 16.5], ["2016-11", 13.7], ["2016-12", 9.9], ["2017-01", 6.4], ["2017-02", 12.2], ["2017-03", 15.6], ["2017-04", 18.1], ["2017-05", 17.7], ["2017-06", 15.4], ["2017-07", 14.9], ["2017-08", 17.5], ["2017-09", 21.6], ["2017-10", 21.7], ["2017-11", 20.9], ["2017-12", 17.8], ["2018-01", 17.5], ["2018-02", 15.1], ["2018-03", 16.5], ["2018-04", 17.2], ["2018-05", 17.1], ["2018-06", 19.5], ["2018-07", 21.1], ["2018-08", 22.6], ["2018-09", 20.5], ["2018-10", 17.2], ["2018-11", 16.9], ["2018-12", 21.5], ["2019-01", 25.0], ["2019-02", 23.9], ["2019-03", 22.1], ["2019-04", 19.8], ["2019-05", 20.4], ["2019-06", 20.8], ["2019-07", 24.1], ["2019-08", 26.9], ["2019-09", 26.5], ["2019-10", 26.2], ["2019-11", 27.5], ["2019-12", 30.0], ["2020-01", 30.3], ["2020-02", 29.9], ["2020-03", 27.6], ["2020-04", 48.1], ["2020-05", 70.9], ["2020-06", 95.4], ["2020-07", 98.5], ["2020-08", 99.1], ["2020-09", 97.4], ["2020-10", 89.0], ["2020-11", 68.0], ["2020-12", 49.4], ["2021-01", 36.0], ["2021-02", 37.5], ["2021-03", 33.0], ["2021-04", 33.0], ["2021-05", 32.0], ["2021-06", 31.7], ["2021-07", 30.9], ["2021-08", 28.1], ["2021-09", 32.0], ["2021-10", 33.7], ["2021-11", 37.4], ["2021-12", 38.7], ["2022-01", 34.9], ["2022-02", 33.2], ["2022-03", 33.1], ["2022-04", 36.0], ["2022-05", 35.1], ["2022-06", 34.2], ["2022-07", 35.3], ["2022-08", 37.6], ["2022-09", 37.7], ["2022-10", 39.2], ["2022-11", 39.6], ["2022-12", 37.7], ["2023-01", 38.2], ["2023-02", 38.0], ["2023-03", 40.6], ["2023-04", 39.4], ["2023-05", 40.3], ["2023-06", 38.2], ["2023-07", 37.4], ["2023-08", 37.5], ["2023-09", 38.7], ["2023-10", 40.9], ["2023-11", 44.3], ["2023-12", 46.6], ["2024-01", 45.6], ["2024-02", 42.6], ["2024-03", 40.5], ["2024-04", 41.3], ["2024-05", 43.1], ["2024-06", 47.4], ["2024-07", 49.5], ["2024-08", 47.0], ["2024-09", 45.0], ["2024-10", 41.3], ["2024-11", 45.9], ["2024-12", 46.7]], "yoy_cpi": [["2016-01", 2.08], ["2016-06", 13.23], ["2017-08", 54.57], ["2018-05", 22.2], ["2018-12", 36.0], ["2019-07", 17.7], ["2019-08", 18.97], ["2020-04", 29.4], ["2020-05", 56.65], ["2020-06", 41.81], ["2020-07", 22.24], ["2020-08", 33.82], ["2020-09", 53.77], ["2021-08", -40.19], ["2021-05", -24.35], ["2021-06", -29.95], ["2022-03", 53.12], ["2023-11", 25.96], ["2023-12", 21.89], ["2024-06", 31.08]], "bands": [{"stress_band": "Moderate", "months": 58, "pct": 48.3}, {"stress_band": "Low", "months": 51, "pct": 42.5}, {"stress_band": "Critical", "months": 6, "pct": 5.0}, {"stress_band": "High", "months": 5, "pct": 4.2}], "anomalies": [{"id": 4, "period": "2020-06", "indicator": "unemployment", "value": 16.41, "z_score": 4.09, "anomaly_type": "Spike"}, {"id": 7, "period": "2020-09", "indicator": "unemployment", "value": 16.23, "z_score": 4.02, "anomaly_type": "Spike"}, {"id": 6, "period": "2020-08", "indicator": "unemployment", "value": 15.96, "z_score": 3.9, "anomaly_type": "Spike"}, {"id": 3, "period": "2020-05", "indicator": "unemployment", "value": 15.9, "z_score": 3.87, "anomaly_type": "Spike"}, {"id": 14, "period": "2020-08", "indicator": "iip_growth", "value": -17.04, "z_score": 4.04, "anomaly_type": "Drop"}, {"id": 13, "period": "2020-07", "indicator": "iip_growth", "value": -16.19, "z_score": 3.87, "anomaly_type": "Drop"}, {"id": 16, "period": "2020-10", "indicator": "iip_growth", "value": -15.54, "z_score": 3.74, "anomaly_type": "Drop"}, {"id": 2, "period": "2020-04", "indicator": "unemployment", "value": 16.12, "z_score": 3.97, "anomaly_type": "Spike"}, {"id": 1, "period": "2020-06", "indicator": "cpi_inflation", "value": 8.48, "z_score": 2.54, "anomaly_type": "Spike"}], "anom_summary": [{"indicator": "unemployment", "total_anomalies": 8, "spikes": 8, "drops": 0, "avg_abs_z": 3.42}, {"indicator": "iip_growth", "total_anomalies": 7, "spikes": 0, "drops": 7, "avg_abs_z": 3.46}, {"indicator": "cpi_inflation", "total_anomalies": 1, "spikes": 1, "drops": 0, "avg_abs_z": 2.54}], "corr": {"cpi_inflation": {"cpi_inflation": 1.0, "unemployment": 0.485, "fuel_price": 0.736, "forex_usd_inr": 0.783, "credit_growth": -0.114, "iip_growth": -0.368, "fiscal_deficit": 0.542}, "unemployment": {"cpi_inflation": 0.485, "unemployment": 1.0, "fuel_price": 0.378, "forex_usd_inr": 0.298, "credit_growth": -0.579, "iip_growth": -0.807, "fiscal_deficit": 0.909}, "fuel_price": {"cpi_inflation": 0.736, "unemployment": 0.378, "fuel_price": 1.0, "forex_usd_inr": 0.901, "credit_growth": -0.02, "iip_growth": -0.245, "fiscal_deficit": 0.454}, "forex_usd_inr": {"cpi_inflation": 0.783, "unemployment": 0.298, "fuel_price": 0.901, "forex_usd_inr": 1.0, "credit_growth": 0.095, "iip_growth": -0.188, "fiscal_deficit": 0.361}, "credit_growth": {"cpi_inflation": -0.114, "unemployment": -0.579, "fuel_price": -0.02, "forex_usd_inr": 0.095, "credit_growth": 1.0, "iip_growth": 0.579, "fiscal_deficit": -0.537}, "iip_growth": {"cpi_inflation": -0.368, "unemployment": -0.807, "fuel_price": -0.245, "forex_usd_inr": -0.188, "credit_growth": 0.579, "iip_growth": 1.0, "fiscal_deficit": -0.8}, "fiscal_deficit": {"cpi_inflation": 0.542, "unemployment": 0.909, "fuel_price": 0.454, "forex_usd_inr": 0.361, "credit_growth": -0.537, "iip_growth": -0.8, "fiscal_deficit": 1.0}}, "macro": [["2015-01", 4.8, 6.16, 59.23, 63.85, 3.13], ["2015-02", 4.44, 6.88, 61.81, 63.01, 3.14], ["2015-03", 4.93, 5.74, 64.19, 62.39, 3.21], ["2015-06", 4.46, 5.57, 61.88, 63.09, 5.12], ["2016-01", 4.9, 6.94, 71.95, 66.01, 5.92], ["2016-06", 5.05, 6.1, 63.09, 66.49, -0.85], ["2017-01", 4.68, 5.51, 66.16, 67.05, 6.97], ["2017-06", 4.93, 5.69, 68.55, 67.63, 9.03], ["2018-01", 5.38, 4.96, 70.26, 70.35, 10.31], ["2018-06", 5.46, 5.79, 72.93, 71.2, 7.31], ["2019-01", 5.71, 6.37, 73.07, 71.98, 4.24], ["2019-06", 5.98, 7.23, 76.11, 71.01, 5.58], ["2020-01", 5.47, 7.85, 71.7, 74.58, 3.76], ["2020-04", 6.91, 16.12, 85.37, 79.79, -13.16], ["2020-07", 7.64, 14.79, 88.34, 79.23, -16.19], ["2020-12", 6.91, 5.09, 80.76, 79.15, -0.79], ["2021-06", 5.94, 5.61, 77.09, 75.78, 10.28], ["2021-12", 5.93, 6.57, 86.76, 76.86, 0.58], ["2022-06", 6.68, 5.96, 82.9, 77.79, 6.88], ["2022-12", 5.62, 6.2, 81.44, 76.51, 4.1], ["2023-06", 6.37, 6.84, 84.07, 79.63, 8.33], ["2023-12", 6.85, 7.41, 79.55, 80.06, 4.34], ["2024-06", 8.35, 7.9, 85.18, 82.44, 5.75], ["2024-12", 7.45, 7.78, 84.1, 83.45, 8.41]], "poverty": [{"year_part": "2015", "state": "Bihar", "avg_poverty": 33.4}, {"year_part": "2015", "state": "Uttar Pradesh", "avg_poverty": 29.21}, {"year_part": "2015", "state": "Odisha", "avg_poverty": 27.86}, {"year_part": "2016", "state": "Bihar", "avg_poverty": 33.66}, {"year_part": "2016", "state": "Uttar Pradesh", "avg_poverty": 29.48}, {"year_part": "2016", "state": "Odisha", "avg_poverty": 27.7}, {"year_part": "2017", "state": "Bihar", "avg_poverty": 34.05}, {"year_part": "2017", "state": "Uttar Pradesh", "avg_poverty": 30.26}, {"year_part": "2017", "state": "Odisha", "avg_poverty": 29.48}, {"year_part": "2018", "state": "Bihar", "avg_poverty": 35.1}, {"year_part": "2018", "state": "Uttar Pradesh", "avg_poverty": 29.31}, {"year_part": "2018", "state": "Odisha", "avg_poverty": 28.19}, {"year_part": "2019", "state": "Bihar", "avg_poverty": 34.3}, {"year_part": "2019", "state": "Uttar Pradesh", "avg_poverty": 30.75}, {"year_part": "2019", "state": "Odisha", "avg_poverty": 28.66}, {"year_part": "2020", "state": "Bihar", "avg_poverty": 34.16}, {"year_part": "2020", "state": "Uttar Pradesh", "avg_poverty": 30.38}, {"year_part": "2020", "state": "Odisha", "avg_poverty": 28.18}, {"year_part": "2021", "state": "Bihar", "avg_poverty": 34.42}, {"year_part": "2021", "state": "Uttar Pradesh", "avg_poverty": 29.68}, {"year_part": "2021", "state": "Odisha", "avg_poverty": 27.78}, {"year_part": "2022", "state": "Bihar", "avg_poverty": 33.4}, {"year_part": "2022", "state": "Uttar Pradesh", "avg_poverty": 29.57}, {"year_part": "2022", "state": "Odisha", "avg_poverty": 28.01}, {"year_part": "2023", "state": "Bihar", "avg_poverty": 34.15}, {"year_part": "2023", "state": "Uttar Pradesh", "avg_poverty": 29.42}, {"year_part": "2023", "state": "Odisha", "avg_poverty": 28.34}, {"year_part": "2024", "state": "Bihar", "avg_poverty": 33.98}, {"year_part": "2024", "state": "Uttar Pradesh", "avg_poverty": 29.91}, {"year_part": "2024", "state": "Odisha", "avg_poverty": 27.95}]};
+
+// ══════════════════════════════════════════
+// HELPERS
+// ══════════════════════════════════════════
+const bandColors = { Low: '#22c55e', Moderate: '#f59e0b', High: '#f97316', Critical: '#ef4444' };
+
+function getEssColor(band) { return bandColors[band] || '#00d4aa'; }
+
+Chart.defaults.color = '#64748b';
+Chart.defaults.borderColor = '#1e2d45';
+Chart.defaults.font.family = "'IBM Plex Mono', monospace";
+Chart.defaults.font.size = 11;
+
+// ══════════════════════════════════════════
+// KPI STRIP
+// ══════════════════════════════════════════
+function buildKPIs() {
+  const last = DATA.ess[DATA.ess.length - 1];
+  const macro = DATA.macro[DATA.macro.length - 1]; // 2024-12
+  const items = [
+    { label: 'ESS Score',       value: last[1].toFixed(1), sub: 'Dec 2024 · Normalised 0–100', color: '#f59e0b' },
+    { label: 'Stress Band',     value: last[2],            sub: 'Current classification',       color: bandColors[last[2]] },
+    { label: 'CPI Inflation',   value: macro[1] + '%',     sub: 'Consumer Price Index',         color: '#00d4aa' },
+    { label: 'Unemployment',    value: macro[2] + '%',     sub: 'Unemployment rate',            color: '#6366f1' },
+    { label: 'Fuel Price',      value: '₹' + macro[3],    sub: 'Per litre (petrol proxy)',      color: '#f97316' },
+    { label: 'USD/INR',         value: macro[4],           sub: 'Forex exchange rate',          color: '#ec4899' },
+    { label: 'Anomalies Found', value: DATA.anomalies.length, sub: 'Z>2.5 or IQR outliers',   color: '#ef4444' },
+    { label: 'Months Analysed', value: DATA.ess.length,   sub: 'Jan 2015 – Dec 2024',          color: '#64748b' },
+  ];
+  const grid = document.getElementById('kpiGrid');
+  items.forEach(item => {
+    grid.innerHTML += `
+    <div class="kpi" style="--kpi-color:${item.color}">
+      <div class="kpi-label">${item.label}</div>
+      <div class="kpi-value">${item.value}</div>
+      <div class="kpi-sub">${item.sub}</div>
+    </div>`;
+  });
+}
+
+// ══════════════════════════════════════════
+// ESS CHART (TABBED)
+// ══════════════════════════════════════════
+let essChart = null;
+const ranges = {
+  full:  ['2015-01','2024-12'],
+  pre:   ['2015-01','2019-12'],
+  covid: ['2020-01','2021-12'],
+  post:  ['2022-01','2024-12'],
+};
+
+function buildEssChart(range='full') {
+  const [from, to] = ranges[range];
+  const filtered = DATA.ess.filter(r => r[0] >= from && r[0] <= to);
+  const rolling  = DATA.rolling.filter(r => r[0] >= from && r[0] <= to);
+
+  const labels = filtered.map(r => r[0]);
+  const vals   = filtered.map(r => r[1]);
+  const roll   = rolling.map(r => r[1]);
+  const colors = filtered.map(r => getEssColor(r[2]) + 'cc');
+  const borders= filtered.map(r => getEssColor(r[2]));
+
+  if (essChart) essChart.destroy();
+
+  essChart = new Chart(document.getElementById('essChart'), {
+    data: {
+      labels,
+      datasets: [
+        {
+          type: 'bar',
+          label: 'ESS Score',
+          data: vals,
+          backgroundColor: colors,
+          borderColor: borders,
+          borderWidth: 1,
+          borderRadius: 2,
+          order: 2,
+        },
+        {
+          type: 'line',
+          label: '3-Month Rolling Avg',
+          data: roll,
+          borderColor: '#00d4aa',
+          backgroundColor: 'transparent',
+          borderWidth: 2,
+          pointRadius: 0,
+          tension: 0.4,
+          order: 1,
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { labels: { color: '#94a3b8', font: { size: 11 } } },
+        tooltip: {
+          callbacks: {
+            label: ctx => {
+              if (ctx.datasetIndex === 0) {
+                const band = filtered[ctx.dataIndex][2];
+                return ` ESS: ${ctx.raw.toFixed(1)}  [${band}]`;
+              }
+              return ` Rolling avg: ${ctx.raw.toFixed(1)}`;
+            }
+          }
+        }
+      },
+      scales: {
+        y: { min: 0, max: 105, grid: { color: '#1e2d45' }, ticks: { color: '#64748b' } },
+        x: { ticks: { maxTicksLimit: 15, color: '#64748b' }, grid: { display: false } }
+      }
+    }
+  });
+}
+
+function switchTab(group, tab) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+  buildEssChart(tab);
+}
+
+// ══════════════════════════════════════════
+// INDICATORS OVERLAY
+// ══════════════════════════════════════════
+function buildIndicatorsChart() {
+  const periods = DATA.macro.map(r => r[0]);
+  // Normalise each series to 0–100
+  const series = {
+    'CPI %':   DATA.macro.map(r => r[1]),
+    'Unemploy %': DATA.macro.map(r => r[2]),
+    'Fuel ₹/L': DATA.macro.map(r => r[3]),
+    'Forex ₹/$': DATA.macro.map(r => r[4]),
+    'IIP Growth': DATA.macro.map(r => r[5]),
+  };
+  const norm = obj => {
+    const mn = Math.min(...obj), mx = Math.max(...obj);
+    return obj.map(v => Math.round((v - mn) / (mx - mn) * 100));
+  };
+  const colors = ['#00d4aa','#6366f1','#f97316','#ec4899','#f59e0b'];
+  const datasets = Object.entries(series).map(([label, data], i) => ({
+    label, data: norm(data),
+    borderColor: colors[i],
+    backgroundColor: 'transparent',
+    borderWidth: 2,
+    pointRadius: 0,
+    tension: 0.3,
+  }));
+  new Chart(document.getElementById('indicatorsChart'), {
+    type: 'line',
+    data: { labels: periods, datasets },
+    options: {
+      responsive: true,
+      plugins: { legend: { labels: { color: '#94a3b8', font: { size: 10 }, boxWidth: 12 } } },
+      scales: {
+        y: { min:0, max:100, grid: { color:'#1e2d45' }, ticks: { color:'#64748b', callback: v => v + '%' } },
+        x: { ticks: { maxTicksLimit: 10, color:'#64748b' }, grid: { display: false } }
+      }
+    }
+  });
+}
+
+// ══════════════════════════════════════════
+// BAND DONUT
+// ══════════════════════════════════════════
+function buildBandChart() {
+  const sorted = ['Low','Moderate','High','Critical'];
+  const bands  = sorted.map(b => DATA.bands.find(d => d.stress_band === b) || {months:0,pct:0});
+  new Chart(document.getElementById('bandChart'), {
+    type: 'doughnut',
+    data: {
+      labels: sorted,
+      datasets: [{
+        data: bands.map(b => b.months),
+        backgroundColor: sorted.map(b => bandColors[b] + 'bb'),
+        borderColor:     sorted.map(b => bandColors[b]),
+        borderWidth: 2,
+        hoverOffset: 8,
+      }]
+    },
+    options: {
+      cutout: '65%',
+      plugins: {
+        legend: { display: false },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.raw} months (${bands[ctx.dataIndex].pct}%)` } }
+      }
+    }
+  });
+  const legend = document.getElementById('bandLegend');
+  sorted.forEach((b, i) => {
+    const d = bands[i];
+    legend.innerHTML += `<span class="band band-${b}">${b} · ${d.months}mo · ${d.pct}%</span>`;
+  });
+}
+
+// ══════════════════════════════════════════
+// YOY CPI
+// ══════════════════════════════════════════
+function buildYoyCpi() {
+  const labels = DATA.yoy_cpi.map(r => r[0]);
+  const vals   = DATA.yoy_cpi.map(r => r[1]);
+  new Chart(document.getElementById('yoyCpiChart'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        label: 'YoY CPI Change (%)',
+        data: vals,
+        backgroundColor: vals.map(v => v > 0 ? '#ef4444bb' : '#22c55ebb'),
+        borderColor:     vals.map(v => v > 0 ? '#ef4444' : '#22c55e'),
+        borderWidth: 1, borderRadius: 3
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { grid: { color:'#1e2d45' }, ticks: { color:'#64748b', callback: v => v + '%' } },
+        x: { ticks: { color:'#64748b', maxTicksLimit: 10 }, grid: { display: false } }
+      }
+    }
+  });
+}
+
+// ══════════════════════════════════════════
+// CORRELATION HEATMAP (pure HTML table)
+// ══════════════════════════════════════════
+function buildCorrHeatmap() {
+  const labels = { cpi_inflation:'CPI', unemployment:'Unemp', fuel_price:'Fuel', forex_usd_inr:'Forex', credit_growth:'Credit', iip_growth:'IIP', fiscal_deficit:'Fiscal' };
+  const keys = Object.keys(labels);
+  let html = '<table class="corr-table"><thead><tr><th></th>';
+  keys.forEach(k => { html += `<th>${labels[k]}</th>`; });
+  html += '</tr></thead><tbody>';
+  keys.forEach(row => {
+    html += `<tr><td class="row-label">${labels[row]}</td>`;
+    keys.forEach(col => {
+      const v = DATA.corr[row][col];
+      const abs = Math.abs(v);
+      const r = v > 0 ? Math.round(abs * 200) : 0;
+      const b = v < 0 ? Math.round(abs * 200) : 0;
+      const g = Math.round(30 + (1 - abs) * 40);
+      const bg = `rgb(${r},${g},${b})`;
+      const tc = abs > 0.5 ? '#fff' : '#94a3b8';
+      html += `<td style="background:${bg};color:${tc}">${v === 1 ? '—' : v.toFixed(2)}</td>`;
+    });
+    html += '</tr>';
+  });
+  html += '</tbody></table>';
+  document.getElementById('corrHeatmap').innerHTML = html;
+}
+
+// ══════════════════════════════════════════
+// ANOMALY BAR
+// ══════════════════════════════════════════
+function buildAnomalyBar() {
+  const labels = DATA.anom_summary.map(r => r.indicator.replace('_',' '));
+  new Chart(document.getElementById('anomalyBar'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        { label: 'Spikes', data: DATA.anom_summary.map(r => r.spikes), backgroundColor: '#ef4444bb', borderColor:'#ef4444', borderWidth:1, borderRadius:4 },
+        { label: 'Drops',  data: DATA.anom_summary.map(r => r.drops),  backgroundColor: '#00d4aabb', borderColor:'#00d4aa', borderWidth:1, borderRadius:4 },
+      ]
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { labels: { color:'#94a3b8', font:{size:11} } } },
+      scales: {
+        y: { stacked: true, grid: { color:'#1e2d45' }, ticks: { color:'#64748b' } },
+        x: { stacked: true, grid: { display:false }, ticks: { color:'#64748b' } }
+      }
+    }
+  });
+}
+
+function buildAnomalyTable() {
+  const sorted = [...DATA.anomalies].sort((a,b) => b.z_score - a.z_score).slice(0,12);
+  let html = '<tr><th>Period</th><th>Indicator</th><th>Value</th><th>Z-Score</th><th>Type</th></tr>';
+  sorted.forEach(r => {
+    const cls = r.anomaly_type === 'Spike' ? 'spike' : 'drop';
+    const ind = r.indicator.replace(/_/g,' ');
+    html += `<tr>
+      <td style="font-family:var(--mono)">${r.period}</td>
+      <td>${ind}</td>
+      <td style="font-family:var(--mono)">${r.value.toFixed(2)}</td>
+      <td style="font-family:var(--mono)">${r.z_score.toFixed(2)}</td>
+      <td class="${cls}">${r.anomaly_type} ↑</td>
+    </tr>`;
+  });
+  document.getElementById('anomTable').innerHTML = html;
+}
+
+// ══════════════════════════════════════════
+// INSIGHTS
+// ══════════════════════════════════════════
+function buildInsights() {
+  const insights = [
+    { type: 'alert', text: '<strong>COVID Shock (Apr–Sep 2020):</strong> ESS hit 100.0 in June 2020 — all-time peak. Unemployment spiked 4.1σ above mean while IIP growth collapsed 4.0σ below. Both flagged as simultaneous anomalies by the hybrid detection engine.' },
+    { type: 'warn',  text: '<strong>Fiscal Deficit × Unemployment Correlation = 0.909</strong> — the strongest inter-indicator relationship in the dataset. Rising deficit consistently precedes higher unemployment, a key leading indicator for policy analysts.' },
+    { type: '',      text: '<strong>Fuel × Forex Correlation = 0.901:</strong> Imported crude cost (USD) and the rupee depreciation form a near-perfect feedback loop, explaining 81% of variance in fuel price movements.' },
+    { type: '',      text: '<strong>Post-2022 Structural Shift:</strong> ESS floor rose from ~10 (2015–18) to ~37 (2022–24), suggesting India\'s macro baseline has permanently shifted to the "Moderate" band after COVID.' },
+    { type: 'warn',  text: '<strong>Bihar remains top poverty state all 10 years (SQL RANK):</strong> Consistently 33–35% poverty rate. The RANK() OVER PARTITION BY query confirms no inter-year mobility in the bottom tier.' },
+  ];
+  const box = document.getElementById('insightsBox');
+  insights.forEach(ins => {
+    box.innerHTML += `<div class="insight ${ins.type}">${ins.text}</div>`;
+  });
+}
+
+// ══════════════════════════════════════════
+// POVERTY CHART
+// ══════════════════════════════════════════
+function buildPovertyChart() {
+  const years  = [...new Set(DATA.poverty.map(r => r.year_part))];
+  const states = ['Bihar','Uttar Pradesh','Odisha'];
+  const colors = ['#ef4444','#f59e0b','#6366f1'];
+  const datasets = states.map((s, i) => ({
+    label: s,
+    data: years.map(y => {
+      const found = DATA.poverty.find(r => r.year_part === y && r.state === s);
+      return found ? found.avg_poverty : null;
+    }),
+    borderColor: colors[i],
+    backgroundColor: colors[i] + '22',
+    fill: true,
+    borderWidth: 2,
+    pointRadius: 3,
+    tension: 0.3,
+  }));
+  new Chart(document.getElementById('povertyChart'), {
+    type: 'line',
+    data: { labels: years, datasets },
+    options: {
+      responsive: true,
+      plugins: { legend: { labels: { color:'#94a3b8', font:{size:11} } } },
+      scales: {
+        y: { grid:{color:'#1e2d45'}, ticks:{color:'#64748b', callback: v => v + '%' }, min: 20 },
+        x: { grid:{display:false}, ticks:{color:'#64748b'} }
+      }
+    }
+  });
+}
+
+// ══════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════
+buildKPIs();
+buildEssChart('full');
+buildIndicatorsChart();
+buildBandChart();
+buildYoyCpi();
+buildCorrHeatmap();
+buildAnomalyBar();
+buildAnomalyTable();
+buildInsights();
+buildPovertyChart();
+</script>
+</body>
+</html>

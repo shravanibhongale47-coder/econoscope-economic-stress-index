@@ -1,0 +1,4890 @@
+{
+  "ess_timeseries": [
+    {
+      "period": "2015-01",
+      "ess_normalised": 11.950970173300087,
+      "stress_band": "Low",
+      "cpi_inflation": 4.8,
+      "unemployment": 6.16,
+      "fuel_price": 59.23,
+      "forex_usd_inr": 63.85,
+      "iip_growth": 3.13
+    },
+    {
+      "period": "2015-02",
+      "ess_normalised": 10.96072919451172,
+      "stress_band": "Low",
+      "cpi_inflation": 4.44,
+      "unemployment": 6.88,
+      "fuel_price": 61.81,
+      "forex_usd_inr": 63.01,
+      "iip_growth": 3.14
+    },
+    {
+      "period": "2015-03",
+      "ess_normalised": 15.645652543848165,
+      "stress_band": "Low",
+      "cpi_inflation": 4.93,
+      "unemployment": 5.74,
+      "fuel_price": 64.19,
+      "forex_usd_inr": 62.39,
+      "iip_growth": 3.21
+    },
+    {
+      "period": "2015-04",
+      "ess_normalised": 14.70489551746194,
+      "stress_band": "Low",
+      "cpi_inflation": 5.48,
+      "unemployment": 6.11,
+      "fuel_price": 65.66,
+      "forex_usd_inr": 64.72,
+      "iip_growth": 9.22
+    },
+    {
+      "period": "2015-05",
+      "ess_normalised": 7.833694431536761,
+      "stress_band": "Low",
+      "cpi_inflation": 4.44,
+      "unemployment": 6.32,
+      "fuel_price": 58.64,
+      "forex_usd_inr": 63.73,
+      "iip_growth": 4.99
+    },
+    {
+      "period": "2015-06",
+      "ess_normalised": 7.560081511439905,
+      "stress_band": "Low",
+      "cpi_inflation": 4.46,
+      "unemployment": 5.57,
+      "fuel_price": 61.88,
+      "forex_usd_inr": 63.09,
+      "iip_growth": 5.12
+    },
+    {
+      "period": "2015-07",
+      "ess_normalised": 13.709316239499575,
+      "stress_band": "Low",
+      "cpi_inflation": 5.57,
+      "unemployment": 6.02,
+      "fuel_price": 61.6,
+      "forex_usd_inr": 64.18,
+      "iip_growth": 6.63
+    },
+    {
+      "period": "2015-08",
+      "ess_normalised": 7.820026456995606,
+      "stress_band": "Low",
+      "cpi_inflation": 5.11,
+      "unemployment": 5.88,
+      "fuel_price": 61.18,
+      "forex_usd_inr": 63.82,
+      "iip_growth": 4.66
+    },
+    {
+      "period": "2015-09",
+      "ess_normalised": 16.82483179547618,
+      "stress_band": "Low",
+      "cpi_inflation": 4.39,
+      "unemployment": 5.95,
+      "fuel_price": 69.86,
+      "forex_usd_inr": 67.3,
+      "iip_growth": 3.42
+    },
+    {
+      "period": "2015-10",
+      "ess_normalised": 15.286099597084165,
+      "stress_band": "Low",
+      "cpi_inflation": 5.01,
+      "unemployment": 5.35,
+      "fuel_price": 65.31,
+      "forex_usd_inr": 66.49,
+      "iip_growth": 3.58
+    },
+    {
+      "period": "2015-11",
+      "ess_normalised": 10.897132343609643,
+      "stress_band": "Low",
+      "cpi_inflation": 4.43,
+      "unemployment": 5.92,
+      "fuel_price": 59.69,
+      "forex_usd_inr": 65.59,
+      "iip_growth": 3.91
+    },
+    {
+      "period": "2015-12",
+      "ess_normalised": 15.88380643781381,
+      "stress_band": "Low",
+      "cpi_inflation": 4.45,
+      "unemployment": 6.26,
+      "fuel_price": 67.52,
+      "forex_usd_inr": 67.53,
+      "iip_growth": 4.0
+    },
+    {
+      "period": "2016-01",
+      "ess_normalised": 21.20831171586886,
+      "stress_band": "Low",
+      "cpi_inflation": 4.9,
+      "unemployment": 6.94,
+      "fuel_price": 71.95,
+      "forex_usd_inr": 66.01,
+      "iip_growth": 5.92
+    },
+    {
+      "period": "2016-02",
+      "ess_normalised": 6.816322492300082,
+      "stress_band": "Low",
+      "cpi_inflation": 3.63,
+      "unemployment": 6.6,
+      "fuel_price": 68.34,
+      "forex_usd_inr": 65.04,
+      "iip_growth": 4.24
+    },
+    {
+      "period": "2016-03",
+      "ess_normalised": 5.267163383334019,
+      "stress_band": "Low",
+      "cpi_inflation": 3.76,
+      "unemployment": 7.45,
+      "fuel_price": 59.62,
+      "forex_usd_inr": 68.06,
+      "iip_growth": 5.95
+    },
+    {
+      "period": "2016-04",
+      "ess_normalised": 11.325828343678419,
+      "stress_band": "Low",
+      "cpi_inflation": 4.48,
+      "unemployment": 5.41,
+      "fuel_price": 63.46,
+      "forex_usd_inr": 67.04,
+      "iip_growth": 3.92
+    },
+    {
+      "period": "2016-05",
+      "ess_normalised": 15.795433546340318,
+      "stress_band": "Low",
+      "cpi_inflation": 4.23,
+      "unemployment": 6.57,
+      "fuel_price": 69.8,
+      "forex_usd_inr": 65.31,
+      "iip_growth": 4.33
+    },
+    {
+      "period": "2016-06",
+      "ess_normalised": 15.671684065575958,
+      "stress_band": "Low",
+      "cpi_inflation": 5.05,
+      "unemployment": 6.1,
+      "fuel_price": 63.09,
+      "forex_usd_inr": 66.49,
+      "iip_growth": -0.85
+    },
+    {
+      "period": "2016-07",
+      "ess_normalised": 14.92747976381816,
+      "stress_band": "Low",
+      "cpi_inflation": 4.33,
+      "unemployment": 7.51,
+      "fuel_price": 67.33,
+      "forex_usd_inr": 65.82,
+      "iip_growth": 6.44
+    },
+    {
+      "period": "2016-08",
+      "ess_normalised": 8.534284554800072,
+      "stress_band": "Low",
+      "cpi_inflation": 4.05,
+      "unemployment": 5.43,
+      "fuel_price": 68.7,
+      "forex_usd_inr": 65.37,
+      "iip_growth": 5.03
+    },
+    {
+      "period": "2016-09",
+      "ess_normalised": 17.24046871441289,
+      "stress_band": "Low",
+      "cpi_inflation": 5.8,
+      "unemployment": 5.41,
+      "fuel_price": 62.96,
+      "forex_usd_inr": 68.3,
+      "iip_growth": 6.66
+    },
+    {
+      "period": "2016-10",
+      "ess_normalised": 23.76355031169797,
+      "stress_band": "Low",
+      "cpi_inflation": 4.81,
+      "unemployment": 5.59,
+      "fuel_price": 66.2,
+      "forex_usd_inr": 69.64,
+      "iip_growth": -3.06
+    },
+    {
+      "period": "2016-11",
+      "ess_normalised": 0.0,
+      "stress_band": "Low",
+      "cpi_inflation": 5.0,
+      "unemployment": 4.54,
+      "fuel_price": 55.28,
+      "forex_usd_inr": 65.83,
+      "iip_growth": 9.41
+    },
+    {
+      "period": "2016-12",
+      "ess_normalised": 5.847478931841561,
+      "stress_band": "Low",
+      "cpi_inflation": 4.13,
+      "unemployment": 5.66,
+      "fuel_price": 63.25,
+      "forex_usd_inr": 68.35,
+      "iip_growth": 3.84
+    },
+    {
+      "period": "2017-01",
+      "ess_normalised": 13.225158540449739,
+      "stress_band": "Low",
+      "cpi_inflation": 4.68,
+      "unemployment": 5.51,
+      "fuel_price": 66.16,
+      "forex_usd_inr": 67.05,
+      "iip_growth": 6.97
+    },
+    {
+      "period": "2017-02",
+      "ess_normalised": 17.524942065138866,
+      "stress_band": "Low",
+      "cpi_inflation": 5.09,
+      "unemployment": 6.16,
+      "fuel_price": 62.88,
+      "forex_usd_inr": 67.41,
+      "iip_growth": 1.61
+    },
+    {
+      "period": "2017-03",
+      "ess_normalised": 16.151663681557526,
+      "stress_band": "Low",
+      "cpi_inflation": 4.36,
+      "unemployment": 6.3,
+      "fuel_price": 73.18,
+      "forex_usd_inr": 67.44,
+      "iip_growth": 5.75
+    },
+    {
+      "period": "2017-04",
+      "ess_normalised": 20.60722281002739,
+      "stress_band": "Low",
+      "cpi_inflation": 5.29,
+      "unemployment": 7.39,
+      "fuel_price": 62.67,
+      "forex_usd_inr": 67.27,
+      "iip_growth": 1.59
+    },
+    {
+      "period": "2017-05",
+      "ess_normalised": 16.41394591670731,
+      "stress_band": "Low",
+      "cpi_inflation": 4.73,
+      "unemployment": 6.75,
+      "fuel_price": 66.34,
+      "forex_usd_inr": 68.53,
+      "iip_growth": 2.68
+    },
+    {
+      "period": "2017-06",
+      "ess_normalised": 9.10249698887172,
+      "stress_band": "Low",
+      "cpi_inflation": 4.93,
+      "unemployment": 5.69,
+      "fuel_price": 68.55,
+      "forex_usd_inr": 67.63,
+      "iip_growth": 9.03
+    },
+    {
+      "period": "2017-07",
+      "ess_normalised": 19.094217235567452,
+      "stress_band": "Low",
+      "cpi_inflation": 4.77,
+      "unemployment": 5.47,
+      "fuel_price": 73.35,
+      "forex_usd_inr": 69.11,
+      "iip_growth": 3.78
+    },
+    {
+      "period": "2017-08",
+      "ess_normalised": 24.44122412397973,
+      "stress_band": "Low",
+      "cpi_inflation": 6.26,
+      "unemployment": 6.46,
+      "fuel_price": 63.49,
+      "forex_usd_inr": 68.89,
+      "iip_growth": 4.8
+    },
+    {
+      "period": "2017-09",
+      "ess_normalised": 21.28960173891417,
+      "stress_band": "Low",
+      "cpi_inflation": 5.16,
+      "unemployment": 5.2,
+      "fuel_price": 72.79,
+      "forex_usd_inr": 68.82,
+      "iip_growth": 6.44
+    },
+    {
+      "period": "2017-10",
+      "ess_normalised": 19.250810283789914,
+      "stress_band": "Low",
+      "cpi_inflation": 4.56,
+      "unemployment": 7.41,
+      "fuel_price": 68.97,
+      "forex_usd_inr": 68.18,
+      "iip_growth": 5.52
+    },
+    {
+      "period": "2017-11",
+      "ess_normalised": 22.237554568667434,
+      "stress_band": "Low",
+      "cpi_inflation": 5.71,
+      "unemployment": 6.97,
+      "fuel_price": 65.71,
+      "forex_usd_inr": 68.74,
+      "iip_growth": 4.66
+    },
+    {
+      "period": "2017-12",
+      "ess_normalised": 12.053597775504825,
+      "stress_band": "Low",
+      "cpi_inflation": 4.5,
+      "unemployment": 5.82,
+      "fuel_price": 70.97,
+      "forex_usd_inr": 70.49,
+      "iip_growth": 5.21
+    },
+    {
+      "period": "2018-01",
+      "ess_normalised": 18.33393525580958,
+      "stress_band": "Low",
+      "cpi_inflation": 5.38,
+      "unemployment": 4.96,
+      "fuel_price": 70.26,
+      "forex_usd_inr": 70.35,
+      "iip_growth": 10.31
+    },
+    {
+      "period": "2018-02",
+      "ess_normalised": 14.8620147060528,
+      "stress_band": "Low",
+      "cpi_inflation": 4.1,
+      "unemployment": 7.12,
+      "fuel_price": 67.67,
+      "forex_usd_inr": 68.73,
+      "iip_growth": 4.17
+    },
+    {
+      "period": "2018-03",
+      "ess_normalised": 16.4403806725159,
+      "stress_band": "Low",
+      "cpi_inflation": 4.5,
+      "unemployment": 6.1,
+      "fuel_price": 70.23,
+      "forex_usd_inr": 70.19,
+      "iip_growth": 4.82
+    },
+    {
+      "period": "2018-04",
+      "ess_normalised": 20.23813546297635,
+      "stress_band": "Low",
+      "cpi_inflation": 5.44,
+      "unemployment": 7.06,
+      "fuel_price": 68.84,
+      "forex_usd_inr": 71.13,
+      "iip_growth": 6.95
+    },
+    {
+      "period": "2018-05",
+      "ess_normalised": 14.646312822506555,
+      "stress_band": "Low",
+      "cpi_inflation": 5.78,
+      "unemployment": 5.09,
+      "fuel_price": 70.8,
+      "forex_usd_inr": 68.38,
+      "iip_growth": 7.1
+    },
+    {
+      "period": "2018-06",
+      "ess_normalised": 23.597893577527927,
+      "stress_band": "Low",
+      "cpi_inflation": 5.46,
+      "unemployment": 5.79,
+      "fuel_price": 72.93,
+      "forex_usd_inr": 71.2,
+      "iip_growth": 7.31
+    },
+    {
+      "period": "2018-07",
+      "ess_normalised": 24.92455501260511,
+      "stress_band": "Low",
+      "cpi_inflation": 5.31,
+      "unemployment": 6.23,
+      "fuel_price": 76.37,
+      "forex_usd_inr": 69.91,
+      "iip_growth": 5.95
+    },
+    {
+      "period": "2018-08",
+      "ess_normalised": 19.226597696512133,
+      "stress_band": "Low",
+      "cpi_inflation": 5.22,
+      "unemployment": 6.27,
+      "fuel_price": 66.7,
+      "forex_usd_inr": 71.55,
+      "iip_growth": 1.5
+    },
+    {
+      "period": "2018-09",
+      "ess_normalised": 17.20859122058646,
+      "stress_band": "Low",
+      "cpi_inflation": 4.54,
+      "unemployment": 5.93,
+      "fuel_price": 78.71,
+      "forex_usd_inr": 70.11,
+      "iip_growth": 8.45
+    },
+    {
+      "period": "2018-10",
+      "ess_normalised": 15.301724542089401,
+      "stress_band": "Low",
+      "cpi_inflation": 5.01,
+      "unemployment": 6.69,
+      "fuel_price": 64.62,
+      "forex_usd_inr": 69.02,
+      "iip_growth": 1.51
+    },
+    {
+      "period": "2018-11",
+      "ess_normalised": 18.214732711834326,
+      "stress_band": "Low",
+      "cpi_inflation": 5.19,
+      "unemployment": 5.52,
+      "fuel_price": 71.13,
+      "forex_usd_inr": 69.39,
+      "iip_growth": 5.14
+    },
+    {
+      "period": "2018-12",
+      "ess_normalised": 31.018650435596562,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.12,
+      "unemployment": 6.17,
+      "fuel_price": 73.93,
+      "forex_usd_inr": 71.56,
+      "iip_growth": 2.51
+    },
+    {
+      "period": "2019-01",
+      "ess_normalised": 25.893026962978333,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.71,
+      "unemployment": 6.37,
+      "fuel_price": 73.07,
+      "forex_usd_inr": 71.98,
+      "iip_growth": 4.24
+    },
+    {
+      "period": "2019-02",
+      "ess_normalised": 14.655894496492358,
+      "stress_band": "Low",
+      "cpi_inflation": 4.47,
+      "unemployment": 6.65,
+      "fuel_price": 70.11,
+      "forex_usd_inr": 70.74,
+      "iip_growth": 5.23
+    },
+    {
+      "period": "2019-03",
+      "ess_normalised": 25.766433421996826,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.74,
+      "unemployment": 6.8,
+      "fuel_price": 71.78,
+      "forex_usd_inr": 72.75,
+      "iip_growth": 5.22
+    },
+    {
+      "period": "2019-04",
+      "ess_normalised": 18.929328190370683,
+      "stress_band": "Low",
+      "cpi_inflation": 5.34,
+      "unemployment": 5.53,
+      "fuel_price": 70.99,
+      "forex_usd_inr": 70.15,
+      "iip_growth": 5.48
+    },
+    {
+      "period": "2019-05",
+      "ess_normalised": 16.422975984035244,
+      "stress_band": "Low",
+      "cpi_inflation": 5.19,
+      "unemployment": 5.25,
+      "fuel_price": 70.86,
+      "forex_usd_inr": 72.22,
+      "iip_growth": 8.47
+    },
+    {
+      "period": "2019-06",
+      "ess_normalised": 27.11753169792334,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.98,
+      "unemployment": 7.23,
+      "fuel_price": 76.11,
+      "forex_usd_inr": 71.01,
+      "iip_growth": 5.58
+    },
+    {
+      "period": "2019-07",
+      "ess_normalised": 28.768793734347025,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.25,
+      "unemployment": 6.58,
+      "fuel_price": 74.59,
+      "forex_usd_inr": 71.84,
+      "iip_growth": 3.84
+    },
+    {
+      "period": "2019-08",
+      "ess_normalised": 24.801151152752844,
+      "stress_band": "Low",
+      "cpi_inflation": 6.21,
+      "unemployment": 5.83,
+      "fuel_price": 71.13,
+      "forex_usd_inr": 72.84,
+      "iip_growth": 6.87
+    },
+    {
+      "period": "2019-09",
+      "ess_normalised": 25.858933609400857,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.17,
+      "unemployment": 7.45,
+      "fuel_price": 76.91,
+      "forex_usd_inr": 71.91,
+      "iip_growth": 7.44
+    },
+    {
+      "period": "2019-10",
+      "ess_normalised": 27.964110106283268,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.51,
+      "unemployment": 6.46,
+      "fuel_price": 75.05,
+      "forex_usd_inr": 72.64,
+      "iip_growth": 1.41
+    },
+    {
+      "period": "2019-11",
+      "ess_normalised": 28.774325543112774,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.92,
+      "unemployment": 7.21,
+      "fuel_price": 77.03,
+      "forex_usd_inr": 74.47,
+      "iip_growth": 5.98
+    },
+    {
+      "period": "2019-12",
+      "ess_normalised": 33.23187728507777,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.32,
+      "unemployment": 6.44,
+      "fuel_price": 76.6,
+      "forex_usd_inr": 72.73,
+      "iip_growth": 6.25
+    },
+    {
+      "period": "2020-01",
+      "ess_normalised": 28.76911748917494,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.47,
+      "unemployment": 7.85,
+      "fuel_price": 71.7,
+      "forex_usd_inr": 74.58,
+      "iip_growth": 3.76
+    },
+    {
+      "period": "2020-02",
+      "ess_normalised": 27.564687633096963,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.67,
+      "unemployment": 7.64,
+      "fuel_price": 72.85,
+      "forex_usd_inr": 72.38,
+      "iip_growth": 7.95
+    },
+    {
+      "period": "2020-03",
+      "ess_normalised": 26.484565660736497,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.14,
+      "unemployment": 6.25,
+      "fuel_price": 77.64,
+      "forex_usd_inr": 74.53,
+      "iip_growth": 4.15
+    },
+    {
+      "period": "2020-04",
+      "ess_normalised": 90.16947136434203,
+      "stress_band": "Critical",
+      "cpi_inflation": 6.91,
+      "unemployment": 16.12,
+      "fuel_price": 85.37,
+      "forex_usd_inr": 79.79,
+      "iip_growth": -13.16
+    },
+    {
+      "period": "2020-05",
+      "ess_normalised": 96.09432202992261,
+      "stress_band": "Critical",
+      "cpi_inflation": 8.13,
+      "unemployment": 15.9,
+      "fuel_price": 83.37,
+      "forex_usd_inr": 75.25,
+      "iip_growth": -13.89
+    },
+    {
+      "period": "2020-06",
+      "ess_normalised": 100.0,
+      "stress_band": "Critical",
+      "cpi_inflation": 8.48,
+      "unemployment": 16.41,
+      "fuel_price": 84.07,
+      "forex_usd_inr": 77.42,
+      "iip_growth": -13.41
+    },
+    {
+      "period": "2020-07",
+      "ess_normalised": 99.34564040484143,
+      "stress_band": "Critical",
+      "cpi_inflation": 7.64,
+      "unemployment": 14.79,
+      "fuel_price": 88.34,
+      "forex_usd_inr": 79.23,
+      "iip_growth": -16.19
+    },
+    {
+      "period": "2020-08",
+      "ess_normalised": 97.86040601870158,
+      "stress_band": "Critical",
+      "cpi_inflation": 8.31,
+      "unemployment": 15.96,
+      "fuel_price": 82.01,
+      "forex_usd_inr": 78.45,
+      "iip_growth": -17.04
+    },
+    {
+      "period": "2020-09",
+      "ess_normalised": 94.90186242662689,
+      "stress_band": "Critical",
+      "cpi_inflation": 7.95,
+      "unemployment": 16.23,
+      "fuel_price": 86.2,
+      "forex_usd_inr": 79.3,
+      "iip_growth": -9.44
+    },
+    {
+      "period": "2020-10",
+      "ess_normalised": 74.37389794215254,
+      "stress_band": "High",
+      "cpi_inflation": 5.56,
+      "unemployment": 14.26,
+      "fuel_price": 83.79,
+      "forex_usd_inr": 78.29,
+      "iip_growth": -15.54
+    },
+    {
+      "period": "2020-11",
+      "ess_normalised": 34.57547520219626,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.19,
+      "unemployment": 5.68,
+      "fuel_price": 75.94,
+      "forex_usd_inr": 79.28,
+      "iip_growth": 2.11
+    },
+    {
+      "period": "2020-12",
+      "ess_normalised": 39.346120118682386,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.91,
+      "unemployment": 5.09,
+      "fuel_price": 80.76,
+      "forex_usd_inr": 79.15,
+      "iip_growth": -0.79
+    },
+    {
+      "period": "2021-01",
+      "ess_normalised": 34.14692887577799,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.99,
+      "unemployment": 6.34,
+      "fuel_price": 80.02,
+      "forex_usd_inr": 76.9,
+      "iip_growth": 3.01
+    },
+    {
+      "period": "2021-02",
+      "ess_normalised": 38.89734260213743,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.97,
+      "unemployment": 7.04,
+      "fuel_price": 80.18,
+      "forex_usd_inr": 75.96,
+      "iip_growth": 1.31
+    },
+    {
+      "period": "2021-03",
+      "ess_normalised": 25.871802141598188,
+      "stress_band": "Moderate",
+      "cpi_inflation": 4.48,
+      "unemployment": 7.6,
+      "fuel_price": 82.12,
+      "forex_usd_inr": 76.22,
+      "iip_growth": 8.73
+    },
+    {
+      "period": "2021-04",
+      "ess_normalised": 34.357083944960394,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.57,
+      "unemployment": 6.61,
+      "fuel_price": 77.83,
+      "forex_usd_inr": 75.48,
+      "iip_growth": 7.15
+    },
+    {
+      "period": "2021-05",
+      "ess_normalised": 35.76921141978941,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.15,
+      "unemployment": 7.71,
+      "fuel_price": 80.35,
+      "forex_usd_inr": 75.55,
+      "iip_growth": 2.92
+    },
+    {
+      "period": "2021-06",
+      "ess_normalised": 25.037283026742195,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.94,
+      "unemployment": 5.61,
+      "fuel_price": 77.09,
+      "forex_usd_inr": 75.78,
+      "iip_growth": 10.28
+    },
+    {
+      "period": "2021-07",
+      "ess_normalised": 32.01401435814119,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.19,
+      "unemployment": 5.39,
+      "fuel_price": 79.52,
+      "forex_usd_inr": 76.93,
+      "iip_growth": 7.11
+    },
+    {
+      "period": "2021-08",
+      "ess_normalised": 27.367440362233985,
+      "stress_band": "Moderate",
+      "cpi_inflation": 4.97,
+      "unemployment": 6.56,
+      "fuel_price": 78.14,
+      "forex_usd_inr": 76.11,
+      "iip_growth": 3.85
+    },
+    {
+      "period": "2021-09",
+      "ess_normalised": 36.71892660870512,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.05,
+      "unemployment": 6.88,
+      "fuel_price": 79.15,
+      "forex_usd_inr": 77.12,
+      "iip_growth": -1.58
+    },
+    {
+      "period": "2021-10",
+      "ess_normalised": 37.006914129444176,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.42,
+      "unemployment": 6.59,
+      "fuel_price": 81.1,
+      "forex_usd_inr": 79.42,
+      "iip_growth": 10.41
+    },
+    {
+      "period": "2021-11",
+      "ess_normalised": 38.40691802623342,
+      "stress_band": "Moderate",
+      "cpi_inflation": 7.11,
+      "unemployment": 5.18,
+      "fuel_price": 76.36,
+      "forex_usd_inr": 78.14,
+      "iip_growth": 1.22
+    },
+    {
+      "period": "2021-12",
+      "ess_normalised": 40.82789616248971,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.93,
+      "unemployment": 6.57,
+      "fuel_price": 86.76,
+      "forex_usd_inr": 76.86,
+      "iip_growth": 0.58
+    },
+    {
+      "period": "2022-01",
+      "ess_normalised": 25.520892533168325,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.78,
+      "unemployment": 5.73,
+      "fuel_price": 76.13,
+      "forex_usd_inr": 78.85,
+      "iip_growth": 7.26
+    },
+    {
+      "period": "2022-02",
+      "ess_normalised": 33.4008665242769,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.98,
+      "unemployment": 7.13,
+      "fuel_price": 75.61,
+      "forex_usd_inr": 77.08,
+      "iip_growth": 10.81
+    },
+    {
+      "period": "2022-03",
+      "ess_normalised": 40.34010910702029,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.86,
+      "unemployment": 6.92,
+      "fuel_price": 84.12,
+      "forex_usd_inr": 75.29,
+      "iip_growth": 8.18
+    },
+    {
+      "period": "2022-04",
+      "ess_normalised": 34.383897746026015,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.52,
+      "unemployment": 6.02,
+      "fuel_price": 83.05,
+      "forex_usd_inr": 76.68,
+      "iip_growth": 6.14
+    },
+    {
+      "period": "2022-05",
+      "ess_normalised": 30.482993359256263,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.03,
+      "unemployment": 6.33,
+      "fuel_price": 82.67,
+      "forex_usd_inr": 75.81,
+      "iip_growth": 6.23
+    },
+    {
+      "period": "2022-06",
+      "ess_normalised": 37.87045018387482,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.68,
+      "unemployment": 5.96,
+      "fuel_price": 82.9,
+      "forex_usd_inr": 77.79,
+      "iip_growth": 6.88
+    },
+    {
+      "period": "2022-07",
+      "ess_normalised": 37.55347168579921,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.45,
+      "unemployment": 6.66,
+      "fuel_price": 80.86,
+      "forex_usd_inr": 78.39,
+      "iip_growth": 6.65
+    },
+    {
+      "period": "2022-08",
+      "ess_normalised": 37.472728615263456,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.99,
+      "unemployment": 7.39,
+      "fuel_price": 77.98,
+      "forex_usd_inr": 80.54,
+      "iip_growth": 5.47
+    },
+    {
+      "period": "2022-09",
+      "ess_normalised": 38.05590058538,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.01,
+      "unemployment": 6.04,
+      "fuel_price": 81.59,
+      "forex_usd_inr": 79.08,
+      "iip_growth": 5.03
+    },
+    {
+      "period": "2022-10",
+      "ess_normalised": 42.17956767876364,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.26,
+      "unemployment": 7.09,
+      "fuel_price": 79.17,
+      "forex_usd_inr": 78.59,
+      "iip_growth": 4.63
+    },
+    {
+      "period": "2022-11",
+      "ess_normalised": 38.507528055230395,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.24,
+      "unemployment": 6.38,
+      "fuel_price": 85.16,
+      "forex_usd_inr": 80.0,
+      "iip_growth": 2.91
+    },
+    {
+      "period": "2022-12",
+      "ess_normalised": 32.40356928901164,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.62,
+      "unemployment": 6.2,
+      "fuel_price": 81.44,
+      "forex_usd_inr": 76.51,
+      "iip_growth": 4.1
+    },
+    {
+      "period": "2023-01",
+      "ess_normalised": 43.76947006951152,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.69,
+      "unemployment": 6.69,
+      "fuel_price": 79.28,
+      "forex_usd_inr": 79.61,
+      "iip_growth": 0.57
+    },
+    {
+      "period": "2023-02",
+      "ess_normalised": 37.976458002255015,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.69,
+      "unemployment": 6.05,
+      "fuel_price": 81.25,
+      "forex_usd_inr": 80.41,
+      "iip_growth": 4.57
+    },
+    {
+      "period": "2023-03",
+      "ess_normalised": 40.089397182777645,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.56,
+      "unemployment": 6.4,
+      "fuel_price": 84.03,
+      "forex_usd_inr": 77.87,
+      "iip_growth": 2.35
+    },
+    {
+      "period": "2023-04",
+      "ess_normalised": 40.101553332309564,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.44,
+      "unemployment": 5.96,
+      "fuel_price": 80.83,
+      "forex_usd_inr": 81.18,
+      "iip_growth": 2.07
+    },
+    {
+      "period": "2023-05",
+      "ess_normalised": 40.658931145445735,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.75,
+      "unemployment": 8.18,
+      "fuel_price": 80.13,
+      "forex_usd_inr": 80.37,
+      "iip_growth": 5.29
+    },
+    {
+      "period": "2023-06",
+      "ess_normalised": 33.9574815617836,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.37,
+      "unemployment": 6.84,
+      "fuel_price": 84.07,
+      "forex_usd_inr": 79.63,
+      "iip_growth": 8.33
+    },
+    {
+      "period": "2023-07",
+      "ess_normalised": 37.5320034725732,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.44,
+      "unemployment": 6.34,
+      "fuel_price": 84.29,
+      "forex_usd_inr": 81.05,
+      "iip_growth": 7.15
+    },
+    {
+      "period": "2023-08",
+      "ess_normalised": 41.14834683639812,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.18,
+      "unemployment": 6.99,
+      "fuel_price": 81.86,
+      "forex_usd_inr": 83.17,
+      "iip_growth": 0.94
+    },
+    {
+      "period": "2023-09",
+      "ess_normalised": 37.295706227023906,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.59,
+      "unemployment": 6.77,
+      "fuel_price": 82.2,
+      "forex_usd_inr": 80.82,
+      "iip_growth": 2.4
+    },
+    {
+      "period": "2023-10",
+      "ess_normalised": 44.20773640380967,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.95,
+      "unemployment": 6.7,
+      "fuel_price": 84.87,
+      "forex_usd_inr": 81.06,
+      "iip_growth": 7.23
+    },
+    {
+      "period": "2023-11",
+      "ess_normalised": 51.38359223230202,
+      "stress_band": "High",
+      "cpi_inflation": 7.86,
+      "unemployment": 7.3,
+      "fuel_price": 79.2,
+      "forex_usd_inr": 80.37,
+      "iip_growth": 2.43
+    },
+    {
+      "period": "2023-12",
+      "ess_normalised": 44.11666269026808,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.85,
+      "unemployment": 7.41,
+      "fuel_price": 79.55,
+      "forex_usd_inr": 80.06,
+      "iip_growth": 4.34
+    },
+    {
+      "period": "2024-01",
+      "ess_normalised": 41.39241012250103,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.92,
+      "unemployment": 6.52,
+      "fuel_price": 82.17,
+      "forex_usd_inr": 82.24,
+      "iip_growth": 6.28
+    },
+    {
+      "period": "2024-02",
+      "ess_normalised": 42.37980167793282,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.75,
+      "unemployment": 6.5,
+      "fuel_price": 84.15,
+      "forex_usd_inr": 80.38,
+      "iip_growth": 2.5
+    },
+    {
+      "period": "2024-03",
+      "ess_normalised": 37.59216951137774,
+      "stress_band": "Moderate",
+      "cpi_inflation": 5.66,
+      "unemployment": 6.72,
+      "fuel_price": 86.2,
+      "forex_usd_inr": 81.65,
+      "iip_growth": 5.19
+    },
+    {
+      "period": "2024-04",
+      "ess_normalised": 43.97344110951779,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.82,
+      "unemployment": 5.31,
+      "fuel_price": 90.48,
+      "forex_usd_inr": 81.15,
+      "iip_growth": 1.6
+    },
+    {
+      "period": "2024-05",
+      "ess_normalised": 47.76016627571597,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.89,
+      "unemployment": 5.87,
+      "fuel_price": 88.53,
+      "forex_usd_inr": 82.46,
+      "iip_growth": 3.44
+    },
+    {
+      "period": "2024-06",
+      "ess_normalised": 50.46427901807186,
+      "stress_band": "High",
+      "cpi_inflation": 8.35,
+      "unemployment": 7.9,
+      "fuel_price": 85.18,
+      "forex_usd_inr": 82.44,
+      "iip_growth": 5.75
+    },
+    {
+      "period": "2024-07",
+      "ess_normalised": 50.41460415446747,
+      "stress_band": "High",
+      "cpi_inflation": 6.78,
+      "unemployment": 8.1,
+      "fuel_price": 85.88,
+      "forex_usd_inr": 83.45,
+      "iip_growth": 0.98
+    },
+    {
+      "period": "2024-08",
+      "ess_normalised": 40.2676775899306,
+      "stress_band": "Moderate",
+      "cpi_inflation": 7.1,
+      "unemployment": 6.79,
+      "fuel_price": 82.65,
+      "forex_usd_inr": 81.75,
+      "iip_growth": 6.07
+    },
+    {
+      "period": "2024-09",
+      "ess_normalised": 44.431457822591305,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.92,
+      "unemployment": 7.37,
+      "fuel_price": 86.3,
+      "forex_usd_inr": 82.2,
+      "iip_growth": 4.93
+    },
+    {
+      "period": "2024-10",
+      "ess_normalised": 39.079763591561864,
+      "stress_band": "Moderate",
+      "cpi_inflation": 6.26,
+      "unemployment": 7.2,
+      "fuel_price": 85.57,
+      "forex_usd_inr": 81.51,
+      "iip_growth": 6.36
+    },
+    {
+      "period": "2024-11",
+      "ess_normalised": 54.154070243849425,
+      "stress_band": "High",
+      "cpi_inflation": 7.66,
+      "unemployment": 9.15,
+      "fuel_price": 87.92,
+      "forex_usd_inr": 82.31,
+      "iip_growth": 5.55
+    },
+    {
+      "period": "2024-12",
+      "ess_normalised": 46.90447092408863,
+      "stress_band": "Moderate",
+      "cpi_inflation": 7.45,
+      "unemployment": 7.78,
+      "fuel_price": 84.1,
+      "forex_usd_inr": 83.45,
+      "iip_growth": 8.41
+    }
+  ],
+  "rolling_ess": [
+    {
+      "period": "2015-01",
+      "ess_normalised": 11.950970173300087,
+      "rolling_3m_avg": 11.950970173300087,
+      "stress_rank": 108
+    },
+    {
+      "period": "2015-02",
+      "ess_normalised": 10.96072919451172,
+      "rolling_3m_avg": 11.455849683905903,
+      "stress_rank": 110
+    },
+    {
+      "period": "2015-03",
+      "ess_normalised": 15.645652543848165,
+      "rolling_3m_avg": 12.85245063721999,
+      "stress_rank": 97
+    },
+    {
+      "period": "2015-04",
+      "ess_normalised": 14.70489551746194,
+      "rolling_3m_avg": 13.770425751940607,
+      "stress_rank": 102
+    },
+    {
+      "period": "2015-05",
+      "ess_normalised": 7.833694431536761,
+      "rolling_3m_avg": 12.728080830948954,
+      "stress_rank": 114
+    },
+    {
+      "period": "2015-06",
+      "ess_normalised": 7.560081511439905,
+      "rolling_3m_avg": 10.03289048681287,
+      "stress_rank": 116
+    },
+    {
+      "period": "2015-07",
+      "ess_normalised": 13.709316239499575,
+      "rolling_3m_avg": 9.70103072749208,
+      "stress_rank": 105
+    },
+    {
+      "period": "2015-08",
+      "ess_normalised": 7.820026456995606,
+      "rolling_3m_avg": 9.696474735978361,
+      "stress_rank": 115
+    },
+    {
+      "period": "2015-09",
+      "ess_normalised": 16.82483179547618,
+      "rolling_3m_avg": 12.78472483065712,
+      "stress_rank": 89
+    },
+    {
+      "period": "2015-10",
+      "ess_normalised": 15.286099597084165,
+      "rolling_3m_avg": 13.310319283185317,
+      "stress_rank": 99
+    },
+    {
+      "period": "2015-11",
+      "ess_normalised": 10.897132343609643,
+      "rolling_3m_avg": 14.336021245389995,
+      "stress_rank": 111
+    },
+    {
+      "period": "2015-12",
+      "ess_normalised": 15.88380643781381,
+      "rolling_3m_avg": 14.022346126169206,
+      "stress_rank": 94
+    },
+    {
+      "period": "2016-01",
+      "ess_normalised": 21.20831171586886,
+      "rolling_3m_avg": 15.99641683243077,
+      "stress_rank": 77
+    },
+    {
+      "period": "2016-02",
+      "ess_normalised": 6.816322492300082,
+      "rolling_3m_avg": 14.63614688199425,
+      "stress_rank": 117
+    },
+    {
+      "period": "2016-03",
+      "ess_normalised": 5.267163383334019,
+      "rolling_3m_avg": 11.097265863834322,
+      "stress_rank": 119
+    },
+    {
+      "period": "2016-04",
+      "ess_normalised": 11.325828343678419,
+      "rolling_3m_avg": 7.80310473977084,
+      "stress_rank": 109
+    },
+    {
+      "period": "2016-05",
+      "ess_normalised": 15.795433546340318,
+      "rolling_3m_avg": 10.79614175778425,
+      "stress_rank": 95
+    },
+    {
+      "period": "2016-06",
+      "ess_normalised": 15.671684065575958,
+      "rolling_3m_avg": 14.264315318531565,
+      "stress_rank": 96
+    },
+    {
+      "period": "2016-07",
+      "ess_normalised": 14.92747976381816,
+      "rolling_3m_avg": 15.464865791911478,
+      "stress_rank": 100
+    },
+    {
+      "period": "2016-08",
+      "ess_normalised": 8.534284554800072,
+      "rolling_3m_avg": 13.044482794731396,
+      "stress_rank": 113
+    },
+    {
+      "period": "2016-09",
+      "ess_normalised": 17.24046871441289,
+      "rolling_3m_avg": 13.567411011010373,
+      "stress_rank": 87
+    },
+    {
+      "period": "2016-10",
+      "ess_normalised": 23.76355031169797,
+      "rolling_3m_avg": 16.512767860303644,
+      "stress_rank": 73
+    },
+    {
+      "period": "2016-11",
+      "ess_normalised": 0.0,
+      "rolling_3m_avg": 13.668006342036954,
+      "stress_rank": 120
+    },
+    {
+      "period": "2016-12",
+      "ess_normalised": 5.847478931841561,
+      "rolling_3m_avg": 9.870343081179843,
+      "stress_rank": 118
+    },
+    {
+      "period": "2017-01",
+      "ess_normalised": 13.225158540449739,
+      "rolling_3m_avg": 6.357545824097099,
+      "stress_rank": 106
+    },
+    {
+      "period": "2017-02",
+      "ess_normalised": 17.524942065138866,
+      "rolling_3m_avg": 12.199193179143387,
+      "stress_rank": 86
+    },
+    {
+      "period": "2017-03",
+      "ess_normalised": 16.151663681557526,
+      "rolling_3m_avg": 15.63392142904871,
+      "stress_rank": 93
+    },
+    {
+      "period": "2017-04",
+      "ess_normalised": 20.60722281002739,
+      "rolling_3m_avg": 18.094609518907927,
+      "stress_rank": 78
+    },
+    {
+      "period": "2017-05",
+      "ess_normalised": 16.41394591670731,
+      "rolling_3m_avg": 17.724277469430742,
+      "stress_rank": 92
+    },
+    {
+      "period": "2017-06",
+      "ess_normalised": 9.10249698887172,
+      "rolling_3m_avg": 15.374555238535473,
+      "stress_rank": 112
+    },
+    {
+      "period": "2017-07",
+      "ess_normalised": 19.094217235567452,
+      "rolling_3m_avg": 14.870220047048827,
+      "stress_rank": 82
+    },
+    {
+      "period": "2017-08",
+      "ess_normalised": 24.44122412397973,
+      "rolling_3m_avg": 17.545979449472966,
+      "stress_rank": 72
+    },
+    {
+      "period": "2017-09",
+      "ess_normalised": 21.28960173891417,
+      "rolling_3m_avg": 21.608347699487116,
+      "stress_rank": 76
+    },
+    {
+      "period": "2017-10",
+      "ess_normalised": 19.250810283789914,
+      "rolling_3m_avg": 21.660545382227937,
+      "stress_rank": 80
+    },
+    {
+      "period": "2017-11",
+      "ess_normalised": 22.237554568667434,
+      "rolling_3m_avg": 20.925988863790504,
+      "stress_rank": 75
+    },
+    {
+      "period": "2017-12",
+      "ess_normalised": 12.053597775504825,
+      "rolling_3m_avg": 17.84732087598739,
+      "stress_rank": 107
+    },
+    {
+      "period": "2018-01",
+      "ess_normalised": 18.33393525580958,
+      "rolling_3m_avg": 17.541695866660614,
+      "stress_rank": 84
+    },
+    {
+      "period": "2018-02",
+      "ess_normalised": 14.8620147060528,
+      "rolling_3m_avg": 15.0831825791224,
+      "stress_rank": 101
+    },
+    {
+      "period": "2018-03",
+      "ess_normalised": 16.4403806725159,
+      "rolling_3m_avg": 16.54544354479276,
+      "stress_rank": 90
+    },
+    {
+      "period": "2018-04",
+      "ess_normalised": 20.23813546297635,
+      "rolling_3m_avg": 17.180176947181682,
+      "stress_rank": 79
+    },
+    {
+      "period": "2018-05",
+      "ess_normalised": 14.646312822506555,
+      "rolling_3m_avg": 17.108276319332933,
+      "stress_rank": 104
+    },
+    {
+      "period": "2018-06",
+      "ess_normalised": 23.597893577527927,
+      "rolling_3m_avg": 19.494113954336942,
+      "stress_rank": 74
+    },
+    {
+      "period": "2018-07",
+      "ess_normalised": 24.92455501260511,
+      "rolling_3m_avg": 21.0562538042132,
+      "stress_rank": 70
+    },
+    {
+      "period": "2018-08",
+      "ess_normalised": 19.226597696512133,
+      "rolling_3m_avg": 22.583015428881723,
+      "stress_rank": 81
+    },
+    {
+      "period": "2018-09",
+      "ess_normalised": 17.20859122058646,
+      "rolling_3m_avg": 20.4532479765679,
+      "stress_rank": 88
+    },
+    {
+      "period": "2018-10",
+      "ess_normalised": 15.301724542089401,
+      "rolling_3m_avg": 17.245637819729332,
+      "stress_rank": 98
+    },
+    {
+      "period": "2018-11",
+      "ess_normalised": 18.214732711834326,
+      "rolling_3m_avg": 16.908349491503397,
+      "stress_rank": 85
+    },
+    {
+      "period": "2018-12",
+      "ess_normalised": 31.018650435596562,
+      "rolling_3m_avg": 21.51170256317343,
+      "stress_rank": 54
+    },
+    {
+      "period": "2019-01",
+      "ess_normalised": 25.893026962978333,
+      "rolling_3m_avg": 25.04213670346974,
+      "stress_rank": 64
+    },
+    {
+      "period": "2019-02",
+      "ess_normalised": 14.655894496492358,
+      "rolling_3m_avg": 23.855857298355755,
+      "stress_rank": 103
+    },
+    {
+      "period": "2019-03",
+      "ess_normalised": 25.766433421996826,
+      "rolling_3m_avg": 22.105118293822503,
+      "stress_rank": 67
+    },
+    {
+      "period": "2019-04",
+      "ess_normalised": 18.929328190370683,
+      "rolling_3m_avg": 19.783885369619956,
+      "stress_rank": 83
+    },
+    {
+      "period": "2019-05",
+      "ess_normalised": 16.422975984035244,
+      "rolling_3m_avg": 20.37291253213425,
+      "stress_rank": 91
+    },
+    {
+      "period": "2019-06",
+      "ess_normalised": 27.11753169792334,
+      "rolling_3m_avg": 20.823278624109758,
+      "stress_rank": 62
+    },
+    {
+      "period": "2019-07",
+      "ess_normalised": 28.768793734347025,
+      "rolling_3m_avg": 24.10310047210187,
+      "stress_rank": 58
+    },
+    {
+      "period": "2019-08",
+      "ess_normalised": 24.801151152752844,
+      "rolling_3m_avg": 26.895825528341067,
+      "stress_rank": 71
+    },
+    {
+      "period": "2019-09",
+      "ess_normalised": 25.858933609400857,
+      "rolling_3m_avg": 26.47629283216691,
+      "stress_rank": 66
+    },
+    {
+      "period": "2019-10",
+      "ess_normalised": 27.964110106283268,
+      "rolling_3m_avg": 26.20806495614566,
+      "stress_rank": 59
+    },
+    {
+      "period": "2019-11",
+      "ess_normalised": 28.774325543112774,
+      "rolling_3m_avg": 27.53245641959897,
+      "stress_rank": 56
+    },
+    {
+      "period": "2019-12",
+      "ess_normalised": 33.23187728507777,
+      "rolling_3m_avg": 29.99010431149127,
+      "stress_rank": 51
+    },
+    {
+      "period": "2020-01",
+      "ess_normalised": 28.76911748917494,
+      "rolling_3m_avg": 30.258440105788495,
+      "stress_rank": 57
+    },
+    {
+      "period": "2020-02",
+      "ess_normalised": 27.564687633096963,
+      "rolling_3m_avg": 29.855227469116556,
+      "stress_rank": 60
+    },
+    {
+      "period": "2020-03",
+      "ess_normalised": 26.484565660736497,
+      "rolling_3m_avg": 27.60612359433613,
+      "stress_rank": 63
+    },
+    {
+      "period": "2020-04",
+      "ess_normalised": 90.16947136434203,
+      "rolling_3m_avg": 48.07290821939183,
+      "stress_rank": 6
+    },
+    {
+      "period": "2020-05",
+      "ess_normalised": 96.09432202992261,
+      "rolling_3m_avg": 70.91611968500038,
+      "stress_rank": 4
+    },
+    {
+      "period": "2020-06",
+      "ess_normalised": 100.0,
+      "rolling_3m_avg": 95.42126446475488,
+      "stress_rank": 1
+    },
+    {
+      "period": "2020-07",
+      "ess_normalised": 99.34564040484143,
+      "rolling_3m_avg": 98.47998747825467,
+      "stress_rank": 2
+    },
+    {
+      "period": "2020-08",
+      "ess_normalised": 97.86040601870158,
+      "rolling_3m_avg": 99.068682141181,
+      "stress_rank": 3
+    },
+    {
+      "period": "2020-09",
+      "ess_normalised": 94.90186242662689,
+      "rolling_3m_avg": 97.36930295005664,
+      "stress_rank": 5
+    },
+    {
+      "period": "2020-10",
+      "ess_normalised": 74.37389794215254,
+      "rolling_3m_avg": 89.04538879582701,
+      "stress_rank": 7
+    },
+    {
+      "period": "2020-11",
+      "ess_normalised": 34.57547520219626,
+      "rolling_3m_avg": 67.95041185699189,
+      "stress_rank": 45
+    },
+    {
+      "period": "2020-12",
+      "ess_normalised": 39.346120118682386,
+      "rolling_3m_avg": 49.43183108767706,
+      "stress_rank": 29
+    },
+    {
+      "period": "2021-01",
+      "ess_normalised": 34.14692887577799,
+      "rolling_3m_avg": 36.02284139888554,
+      "stress_rank": 48
+    },
+    {
+      "period": "2021-02",
+      "ess_normalised": 38.89734260213743,
+      "rolling_3m_avg": 37.463463865532596,
+      "stress_rank": 31
+    },
+    {
+      "period": "2021-03",
+      "ess_normalised": 25.871802141598188,
+      "rolling_3m_avg": 32.97202453983787,
+      "stress_rank": 65
+    },
+    {
+      "period": "2021-04",
+      "ess_normalised": 34.357083944960394,
+      "rolling_3m_avg": 33.04207622956534,
+      "stress_rank": 47
+    },
+    {
+      "period": "2021-05",
+      "ess_normalised": 35.76921141978941,
+      "rolling_3m_avg": 31.99936583544933,
+      "stress_rank": 44
+    },
+    {
+      "period": "2021-06",
+      "ess_normalised": 25.037283026742195,
+      "rolling_3m_avg": 31.721192797163997,
+      "stress_rank": 69
+    },
+    {
+      "period": "2021-07",
+      "ess_normalised": 32.01401435814119,
+      "rolling_3m_avg": 30.940169601557596,
+      "stress_rank": 53
+    },
+    {
+      "period": "2021-08",
+      "ess_normalised": 27.367440362233985,
+      "rolling_3m_avg": 28.139579249039127,
+      "stress_rank": 61
+    },
+    {
+      "period": "2021-09",
+      "ess_normalised": 36.71892660870512,
+      "rolling_3m_avg": 32.03346044302676,
+      "stress_rank": 43
+    },
+    {
+      "period": "2021-10",
+      "ess_normalised": 37.006914129444176,
+      "rolling_3m_avg": 33.69776036679443,
+      "stress_rank": 42
+    },
+    {
+      "period": "2021-11",
+      "ess_normalised": 38.40691802623342,
+      "rolling_3m_avg": 37.37758625479424,
+      "stress_rank": 33
+    },
+    {
+      "period": "2021-12",
+      "ess_normalised": 40.82789616248971,
+      "rolling_3m_avg": 38.74724277272244,
+      "stress_rank": 23
+    },
+    {
+      "period": "2022-01",
+      "ess_normalised": 25.520892533168325,
+      "rolling_3m_avg": 34.91856890729715,
+      "stress_rank": 68
+    },
+    {
+      "period": "2022-02",
+      "ess_normalised": 33.4008665242769,
+      "rolling_3m_avg": 33.249885073311646,
+      "stress_rank": 50
+    },
+    {
+      "period": "2022-03",
+      "ess_normalised": 40.34010910702029,
+      "rolling_3m_avg": 33.08728938815517,
+      "stress_rank": 25
+    },
+    {
+      "period": "2022-04",
+      "ess_normalised": 34.383897746026015,
+      "rolling_3m_avg": 36.04162445910774,
+      "stress_rank": 46
+    },
+    {
+      "period": "2022-05",
+      "ess_normalised": 30.482993359256263,
+      "rolling_3m_avg": 35.06900007076752,
+      "stress_rank": 55
+    },
+    {
+      "period": "2022-06",
+      "ess_normalised": 37.87045018387482,
+      "rolling_3m_avg": 34.245780429719034,
+      "stress_rank": 36
+    },
+    {
+      "period": "2022-07",
+      "ess_normalised": 37.55347168579921,
+      "rolling_3m_avg": 35.3023050763101,
+      "stress_rank": 38
+    },
+    {
+      "period": "2022-08",
+      "ess_normalised": 37.472728615263456,
+      "rolling_3m_avg": 37.632216828312494,
+      "stress_rank": 40
+    },
+    {
+      "period": "2022-09",
+      "ess_normalised": 38.05590058538,
+      "rolling_3m_avg": 37.694033628814225,
+      "stress_rank": 34
+    },
+    {
+      "period": "2022-10",
+      "ess_normalised": 42.17956767876364,
+      "rolling_3m_avg": 39.236065626469035,
+      "stress_rank": 20
+    },
+    {
+      "period": "2022-11",
+      "ess_normalised": 38.507528055230395,
+      "rolling_3m_avg": 39.58099877312468,
+      "stress_rank": 32
+    },
+    {
+      "period": "2022-12",
+      "ess_normalised": 32.40356928901164,
+      "rolling_3m_avg": 37.69688834100189,
+      "stress_rank": 52
+    },
+    {
+      "period": "2023-01",
+      "ess_normalised": 43.76947006951152,
+      "rolling_3m_avg": 38.22685580458452,
+      "stress_rank": 18
+    },
+    {
+      "period": "2023-02",
+      "ess_normalised": 37.976458002255015,
+      "rolling_3m_avg": 38.04983245359273,
+      "stress_rank": 35
+    },
+    {
+      "period": "2023-03",
+      "ess_normalised": 40.089397182777645,
+      "rolling_3m_avg": 40.61177508484806,
+      "stress_rank": 28
+    },
+    {
+      "period": "2023-04",
+      "ess_normalised": 40.101553332309564,
+      "rolling_3m_avg": 39.38913617244741,
+      "stress_rank": 27
+    },
+    {
+      "period": "2023-05",
+      "ess_normalised": 40.658931145445735,
+      "rolling_3m_avg": 40.28329388684431,
+      "stress_rank": 24
+    },
+    {
+      "period": "2023-06",
+      "ess_normalised": 33.9574815617836,
+      "rolling_3m_avg": 38.23932201317964,
+      "stress_rank": 49
+    },
+    {
+      "period": "2023-07",
+      "ess_normalised": 37.5320034725732,
+      "rolling_3m_avg": 37.38280539326751,
+      "stress_rank": 39
+    },
+    {
+      "period": "2023-08",
+      "ess_normalised": 41.14834683639812,
+      "rolling_3m_avg": 37.54594395691831,
+      "stress_rank": 22
+    },
+    {
+      "period": "2023-09",
+      "ess_normalised": 37.295706227023906,
+      "rolling_3m_avg": 38.65868551199841,
+      "stress_rank": 41
+    },
+    {
+      "period": "2023-10",
+      "ess_normalised": 44.20773640380967,
+      "rolling_3m_avg": 40.883929822410565,
+      "stress_rank": 15
+    },
+    {
+      "period": "2023-11",
+      "ess_normalised": 51.38359223230202,
+      "rolling_3m_avg": 44.295678287711866,
+      "stress_rank": 9
+    },
+    {
+      "period": "2023-12",
+      "ess_normalised": 44.11666269026808,
+      "rolling_3m_avg": 46.56933044212659,
+      "stress_rank": 16
+    },
+    {
+      "period": "2024-01",
+      "ess_normalised": 41.39241012250103,
+      "rolling_3m_avg": 45.63088834835705,
+      "stress_rank": 21
+    },
+    {
+      "period": "2024-02",
+      "ess_normalised": 42.37980167793282,
+      "rolling_3m_avg": 42.62962483023398,
+      "stress_rank": 19
+    },
+    {
+      "period": "2024-03",
+      "ess_normalised": 37.59216951137774,
+      "rolling_3m_avg": 40.454793770603864,
+      "stress_rank": 37
+    },
+    {
+      "period": "2024-04",
+      "ess_normalised": 43.97344110951779,
+      "rolling_3m_avg": 41.315137432942784,
+      "stress_rank": 17
+    },
+    {
+      "period": "2024-05",
+      "ess_normalised": 47.76016627571597,
+      "rolling_3m_avg": 43.1085922988705,
+      "stress_rank": 12
+    },
+    {
+      "period": "2024-06",
+      "ess_normalised": 50.46427901807186,
+      "rolling_3m_avg": 47.399295467768546,
+      "stress_rank": 10
+    },
+    {
+      "period": "2024-07",
+      "ess_normalised": 50.41460415446747,
+      "rolling_3m_avg": 49.5463498160851,
+      "stress_rank": 11
+    },
+    {
+      "period": "2024-08",
+      "ess_normalised": 40.2676775899306,
+      "rolling_3m_avg": 47.04885358748998,
+      "stress_rank": 26
+    },
+    {
+      "period": "2024-09",
+      "ess_normalised": 44.431457822591305,
+      "rolling_3m_avg": 45.03791318899646,
+      "stress_rank": 14
+    },
+    {
+      "period": "2024-10",
+      "ess_normalised": 39.079763591561864,
+      "rolling_3m_avg": 41.25963300136126,
+      "stress_rank": 30
+    },
+    {
+      "period": "2024-11",
+      "ess_normalised": 54.154070243849425,
+      "rolling_3m_avg": 45.88843055266753,
+      "stress_rank": 8
+    },
+    {
+      "period": "2024-12",
+      "ess_normalised": 46.90447092408863,
+      "rolling_3m_avg": 46.712768253166644,
+      "stress_rank": 13
+    }
+  ],
+  "yoy_cpi": [
+    {
+      "period": "2016-01",
+      "current_cpi": 4.9,
+      "prev_year_cpi": 4.8,
+      "yoy_pct_change": 2.08
+    },
+    {
+      "period": "2016-02",
+      "current_cpi": 3.63,
+      "prev_year_cpi": 4.44,
+      "yoy_pct_change": -18.24
+    },
+    {
+      "period": "2016-03",
+      "current_cpi": 3.76,
+      "prev_year_cpi": 4.93,
+      "yoy_pct_change": -23.73
+    },
+    {
+      "period": "2016-04",
+      "current_cpi": 4.48,
+      "prev_year_cpi": 5.48,
+      "yoy_pct_change": -18.25
+    },
+    {
+      "period": "2016-05",
+      "current_cpi": 4.23,
+      "prev_year_cpi": 4.44,
+      "yoy_pct_change": -4.73
+    },
+    {
+      "period": "2016-06",
+      "current_cpi": 5.05,
+      "prev_year_cpi": 4.46,
+      "yoy_pct_change": 13.23
+    },
+    {
+      "period": "2016-07",
+      "current_cpi": 4.33,
+      "prev_year_cpi": 5.57,
+      "yoy_pct_change": -22.26
+    },
+    {
+      "period": "2016-08",
+      "current_cpi": 4.05,
+      "prev_year_cpi": 5.11,
+      "yoy_pct_change": -20.74
+    },
+    {
+      "period": "2016-09",
+      "current_cpi": 5.8,
+      "prev_year_cpi": 4.39,
+      "yoy_pct_change": 32.12
+    },
+    {
+      "period": "2016-10",
+      "current_cpi": 4.81,
+      "prev_year_cpi": 5.01,
+      "yoy_pct_change": -3.99
+    },
+    {
+      "period": "2016-11",
+      "current_cpi": 5.0,
+      "prev_year_cpi": 4.43,
+      "yoy_pct_change": 12.87
+    },
+    {
+      "period": "2016-12",
+      "current_cpi": 4.13,
+      "prev_year_cpi": 4.45,
+      "yoy_pct_change": -7.19
+    },
+    {
+      "period": "2017-01",
+      "current_cpi": 4.68,
+      "prev_year_cpi": 4.9,
+      "yoy_pct_change": -4.49
+    },
+    {
+      "period": "2017-02",
+      "current_cpi": 5.09,
+      "prev_year_cpi": 3.63,
+      "yoy_pct_change": 40.22
+    },
+    {
+      "period": "2017-03",
+      "current_cpi": 4.36,
+      "prev_year_cpi": 3.76,
+      "yoy_pct_change": 15.96
+    },
+    {
+      "period": "2017-04",
+      "current_cpi": 5.29,
+      "prev_year_cpi": 4.48,
+      "yoy_pct_change": 18.08
+    },
+    {
+      "period": "2017-05",
+      "current_cpi": 4.73,
+      "prev_year_cpi": 4.23,
+      "yoy_pct_change": 11.82
+    },
+    {
+      "period": "2017-06",
+      "current_cpi": 4.93,
+      "prev_year_cpi": 5.05,
+      "yoy_pct_change": -2.38
+    },
+    {
+      "period": "2017-07",
+      "current_cpi": 4.77,
+      "prev_year_cpi": 4.33,
+      "yoy_pct_change": 10.16
+    },
+    {
+      "period": "2017-08",
+      "current_cpi": 6.26,
+      "prev_year_cpi": 4.05,
+      "yoy_pct_change": 54.57
+    },
+    {
+      "period": "2017-09",
+      "current_cpi": 5.16,
+      "prev_year_cpi": 5.8,
+      "yoy_pct_change": -11.03
+    },
+    {
+      "period": "2017-10",
+      "current_cpi": 4.56,
+      "prev_year_cpi": 4.81,
+      "yoy_pct_change": -5.2
+    },
+    {
+      "period": "2017-11",
+      "current_cpi": 5.71,
+      "prev_year_cpi": 5.0,
+      "yoy_pct_change": 14.2
+    },
+    {
+      "period": "2017-12",
+      "current_cpi": 4.5,
+      "prev_year_cpi": 4.13,
+      "yoy_pct_change": 8.96
+    },
+    {
+      "period": "2018-01",
+      "current_cpi": 5.38,
+      "prev_year_cpi": 4.68,
+      "yoy_pct_change": 14.96
+    },
+    {
+      "period": "2018-02",
+      "current_cpi": 4.1,
+      "prev_year_cpi": 5.09,
+      "yoy_pct_change": -19.45
+    },
+    {
+      "period": "2018-03",
+      "current_cpi": 4.5,
+      "prev_year_cpi": 4.36,
+      "yoy_pct_change": 3.21
+    },
+    {
+      "period": "2018-04",
+      "current_cpi": 5.44,
+      "prev_year_cpi": 5.29,
+      "yoy_pct_change": 2.84
+    },
+    {
+      "period": "2018-05",
+      "current_cpi": 5.78,
+      "prev_year_cpi": 4.73,
+      "yoy_pct_change": 22.2
+    },
+    {
+      "period": "2018-06",
+      "current_cpi": 5.46,
+      "prev_year_cpi": 4.93,
+      "yoy_pct_change": 10.75
+    },
+    {
+      "period": "2018-07",
+      "current_cpi": 5.31,
+      "prev_year_cpi": 4.77,
+      "yoy_pct_change": 11.32
+    },
+    {
+      "period": "2018-08",
+      "current_cpi": 5.22,
+      "prev_year_cpi": 6.26,
+      "yoy_pct_change": -16.61
+    },
+    {
+      "period": "2018-09",
+      "current_cpi": 4.54,
+      "prev_year_cpi": 5.16,
+      "yoy_pct_change": -12.02
+    },
+    {
+      "period": "2018-10",
+      "current_cpi": 5.01,
+      "prev_year_cpi": 4.56,
+      "yoy_pct_change": 9.87
+    },
+    {
+      "period": "2018-11",
+      "current_cpi": 5.19,
+      "prev_year_cpi": 5.71,
+      "yoy_pct_change": -9.11
+    },
+    {
+      "period": "2018-12",
+      "current_cpi": 6.12,
+      "prev_year_cpi": 4.5,
+      "yoy_pct_change": 36.0
+    },
+    {
+      "period": "2019-01",
+      "current_cpi": 5.71,
+      "prev_year_cpi": 5.38,
+      "yoy_pct_change": 6.13
+    },
+    {
+      "period": "2019-02",
+      "current_cpi": 4.47,
+      "prev_year_cpi": 4.1,
+      "yoy_pct_change": 9.02
+    },
+    {
+      "period": "2019-03",
+      "current_cpi": 5.74,
+      "prev_year_cpi": 4.5,
+      "yoy_pct_change": 27.56
+    },
+    {
+      "period": "2019-04",
+      "current_cpi": 5.34,
+      "prev_year_cpi": 5.44,
+      "yoy_pct_change": -1.84
+    },
+    {
+      "period": "2019-05",
+      "current_cpi": 5.19,
+      "prev_year_cpi": 5.78,
+      "yoy_pct_change": -10.21
+    },
+    {
+      "period": "2019-06",
+      "current_cpi": 5.98,
+      "prev_year_cpi": 5.46,
+      "yoy_pct_change": 9.52
+    },
+    {
+      "period": "2019-07",
+      "current_cpi": 6.25,
+      "prev_year_cpi": 5.31,
+      "yoy_pct_change": 17.7
+    },
+    {
+      "period": "2019-08",
+      "current_cpi": 6.21,
+      "prev_year_cpi": 5.22,
+      "yoy_pct_change": 18.97
+    },
+    {
+      "period": "2019-09",
+      "current_cpi": 5.17,
+      "prev_year_cpi": 4.54,
+      "yoy_pct_change": 13.88
+    },
+    {
+      "period": "2019-10",
+      "current_cpi": 5.51,
+      "prev_year_cpi": 5.01,
+      "yoy_pct_change": 9.98
+    },
+    {
+      "period": "2019-11",
+      "current_cpi": 5.92,
+      "prev_year_cpi": 5.19,
+      "yoy_pct_change": 14.07
+    },
+    {
+      "period": "2019-12",
+      "current_cpi": 6.32,
+      "prev_year_cpi": 6.12,
+      "yoy_pct_change": 3.27
+    },
+    {
+      "period": "2020-01",
+      "current_cpi": 5.47,
+      "prev_year_cpi": 5.71,
+      "yoy_pct_change": -4.2
+    },
+    {
+      "period": "2020-02",
+      "current_cpi": 5.67,
+      "prev_year_cpi": 4.47,
+      "yoy_pct_change": 26.85
+    },
+    {
+      "period": "2020-03",
+      "current_cpi": 5.14,
+      "prev_year_cpi": 5.74,
+      "yoy_pct_change": -10.45
+    },
+    {
+      "period": "2020-04",
+      "current_cpi": 6.91,
+      "prev_year_cpi": 5.34,
+      "yoy_pct_change": 29.4
+    },
+    {
+      "period": "2020-05",
+      "current_cpi": 8.13,
+      "prev_year_cpi": 5.19,
+      "yoy_pct_change": 56.65
+    },
+    {
+      "period": "2020-06",
+      "current_cpi": 8.48,
+      "prev_year_cpi": 5.98,
+      "yoy_pct_change": 41.81
+    },
+    {
+      "period": "2020-07",
+      "current_cpi": 7.64,
+      "prev_year_cpi": 6.25,
+      "yoy_pct_change": 22.24
+    },
+    {
+      "period": "2020-08",
+      "current_cpi": 8.31,
+      "prev_year_cpi": 6.21,
+      "yoy_pct_change": 33.82
+    },
+    {
+      "period": "2020-09",
+      "current_cpi": 7.95,
+      "prev_year_cpi": 5.17,
+      "yoy_pct_change": 53.77
+    },
+    {
+      "period": "2020-10",
+      "current_cpi": 5.56,
+      "prev_year_cpi": 5.51,
+      "yoy_pct_change": 0.91
+    },
+    {
+      "period": "2020-11",
+      "current_cpi": 6.19,
+      "prev_year_cpi": 5.92,
+      "yoy_pct_change": 4.56
+    },
+    {
+      "period": "2020-12",
+      "current_cpi": 6.91,
+      "prev_year_cpi": 6.32,
+      "yoy_pct_change": 9.34
+    },
+    {
+      "period": "2021-01",
+      "current_cpi": 5.99,
+      "prev_year_cpi": 5.47,
+      "yoy_pct_change": 9.51
+    },
+    {
+      "period": "2021-02",
+      "current_cpi": 6.97,
+      "prev_year_cpi": 5.67,
+      "yoy_pct_change": 22.93
+    },
+    {
+      "period": "2021-03",
+      "current_cpi": 4.48,
+      "prev_year_cpi": 5.14,
+      "yoy_pct_change": -12.84
+    },
+    {
+      "period": "2021-04",
+      "current_cpi": 6.57,
+      "prev_year_cpi": 6.91,
+      "yoy_pct_change": -4.92
+    },
+    {
+      "period": "2021-05",
+      "current_cpi": 6.15,
+      "prev_year_cpi": 8.13,
+      "yoy_pct_change": -24.35
+    },
+    {
+      "period": "2021-06",
+      "current_cpi": 5.94,
+      "prev_year_cpi": 8.48,
+      "yoy_pct_change": -29.95
+    },
+    {
+      "period": "2021-07",
+      "current_cpi": 6.19,
+      "prev_year_cpi": 7.64,
+      "yoy_pct_change": -18.98
+    },
+    {
+      "period": "2021-08",
+      "current_cpi": 4.97,
+      "prev_year_cpi": 8.31,
+      "yoy_pct_change": -40.19
+    },
+    {
+      "period": "2021-09",
+      "current_cpi": 6.05,
+      "prev_year_cpi": 7.95,
+      "yoy_pct_change": -23.9
+    },
+    {
+      "period": "2021-10",
+      "current_cpi": 6.42,
+      "prev_year_cpi": 5.56,
+      "yoy_pct_change": 15.47
+    },
+    {
+      "period": "2021-11",
+      "current_cpi": 7.11,
+      "prev_year_cpi": 6.19,
+      "yoy_pct_change": 14.86
+    },
+    {
+      "period": "2021-12",
+      "current_cpi": 5.93,
+      "prev_year_cpi": 6.91,
+      "yoy_pct_change": -14.18
+    },
+    {
+      "period": "2022-01",
+      "current_cpi": 5.78,
+      "prev_year_cpi": 5.99,
+      "yoy_pct_change": -3.51
+    },
+    {
+      "period": "2022-02",
+      "current_cpi": 5.98,
+      "prev_year_cpi": 6.97,
+      "yoy_pct_change": -14.2
+    },
+    {
+      "period": "2022-03",
+      "current_cpi": 6.86,
+      "prev_year_cpi": 4.48,
+      "yoy_pct_change": 53.12
+    },
+    {
+      "period": "2022-04",
+      "current_cpi": 6.52,
+      "prev_year_cpi": 6.57,
+      "yoy_pct_change": -0.76
+    },
+    {
+      "period": "2022-05",
+      "current_cpi": 6.03,
+      "prev_year_cpi": 6.15,
+      "yoy_pct_change": -1.95
+    },
+    {
+      "period": "2022-06",
+      "current_cpi": 6.68,
+      "prev_year_cpi": 5.94,
+      "yoy_pct_change": 12.46
+    },
+    {
+      "period": "2022-07",
+      "current_cpi": 6.45,
+      "prev_year_cpi": 6.19,
+      "yoy_pct_change": 4.2
+    },
+    {
+      "period": "2022-08",
+      "current_cpi": 6.99,
+      "prev_year_cpi": 4.97,
+      "yoy_pct_change": 40.64
+    },
+    {
+      "period": "2022-09",
+      "current_cpi": 6.01,
+      "prev_year_cpi": 6.05,
+      "yoy_pct_change": -0.66
+    },
+    {
+      "period": "2022-10",
+      "current_cpi": 6.26,
+      "prev_year_cpi": 6.42,
+      "yoy_pct_change": -2.49
+    },
+    {
+      "period": "2022-11",
+      "current_cpi": 6.24,
+      "prev_year_cpi": 7.11,
+      "yoy_pct_change": -12.24
+    },
+    {
+      "period": "2022-12",
+      "current_cpi": 5.62,
+      "prev_year_cpi": 5.93,
+      "yoy_pct_change": -5.23
+    },
+    {
+      "period": "2023-01",
+      "current_cpi": 6.69,
+      "prev_year_cpi": 5.78,
+      "yoy_pct_change": 15.74
+    },
+    {
+      "period": "2023-02",
+      "current_cpi": 6.69,
+      "prev_year_cpi": 5.98,
+      "yoy_pct_change": 11.87
+    },
+    {
+      "period": "2023-03",
+      "current_cpi": 6.56,
+      "prev_year_cpi": 6.86,
+      "yoy_pct_change": -4.37
+    },
+    {
+      "period": "2023-04",
+      "current_cpi": 6.44,
+      "prev_year_cpi": 6.52,
+      "yoy_pct_change": -1.23
+    },
+    {
+      "period": "2023-05",
+      "current_cpi": 5.75,
+      "prev_year_cpi": 6.03,
+      "yoy_pct_change": -4.64
+    },
+    {
+      "period": "2023-06",
+      "current_cpi": 6.37,
+      "prev_year_cpi": 6.68,
+      "yoy_pct_change": -4.64
+    },
+    {
+      "period": "2023-07",
+      "current_cpi": 6.44,
+      "prev_year_cpi": 6.45,
+      "yoy_pct_change": -0.16
+    },
+    {
+      "period": "2023-08",
+      "current_cpi": 6.18,
+      "prev_year_cpi": 6.99,
+      "yoy_pct_change": -11.59
+    },
+    {
+      "period": "2023-09",
+      "current_cpi": 6.59,
+      "prev_year_cpi": 6.01,
+      "yoy_pct_change": 9.65
+    },
+    {
+      "period": "2023-10",
+      "current_cpi": 6.95,
+      "prev_year_cpi": 6.26,
+      "yoy_pct_change": 11.02
+    },
+    {
+      "period": "2023-11",
+      "current_cpi": 7.86,
+      "prev_year_cpi": 6.24,
+      "yoy_pct_change": 25.96
+    },
+    {
+      "period": "2023-12",
+      "current_cpi": 6.85,
+      "prev_year_cpi": 5.62,
+      "yoy_pct_change": 21.89
+    },
+    {
+      "period": "2024-01",
+      "current_cpi": 6.92,
+      "prev_year_cpi": 6.69,
+      "yoy_pct_change": 3.44
+    },
+    {
+      "period": "2024-02",
+      "current_cpi": 6.75,
+      "prev_year_cpi": 6.69,
+      "yoy_pct_change": 0.9
+    },
+    {
+      "period": "2024-03",
+      "current_cpi": 5.66,
+      "prev_year_cpi": 6.56,
+      "yoy_pct_change": -13.72
+    },
+    {
+      "period": "2024-04",
+      "current_cpi": 6.82,
+      "prev_year_cpi": 6.44,
+      "yoy_pct_change": 5.9
+    },
+    {
+      "period": "2024-05",
+      "current_cpi": 6.89,
+      "prev_year_cpi": 5.75,
+      "yoy_pct_change": 19.83
+    },
+    {
+      "period": "2024-06",
+      "current_cpi": 8.35,
+      "prev_year_cpi": 6.37,
+      "yoy_pct_change": 31.08
+    },
+    {
+      "period": "2024-07",
+      "current_cpi": 6.78,
+      "prev_year_cpi": 6.44,
+      "yoy_pct_change": 5.28
+    },
+    {
+      "period": "2024-08",
+      "current_cpi": 7.1,
+      "prev_year_cpi": 6.18,
+      "yoy_pct_change": 14.89
+    },
+    {
+      "period": "2024-09",
+      "current_cpi": 6.92,
+      "prev_year_cpi": 6.59,
+      "yoy_pct_change": 5.01
+    },
+    {
+      "period": "2024-10",
+      "current_cpi": 6.26,
+      "prev_year_cpi": 6.95,
+      "yoy_pct_change": -9.93
+    },
+    {
+      "period": "2024-11",
+      "current_cpi": 7.66,
+      "prev_year_cpi": 7.86,
+      "yoy_pct_change": -2.54
+    },
+    {
+      "period": "2024-12",
+      "current_cpi": 7.45,
+      "prev_year_cpi": 6.85,
+      "yoy_pct_change": 8.76
+    }
+  ],
+  "top_poverty": [
+    {
+      "year_part": "2015",
+      "state": "Bihar",
+      "avg_poverty": 33.4
+    },
+    {
+      "year_part": "2015",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.21
+    },
+    {
+      "year_part": "2015",
+      "state": "Odisha",
+      "avg_poverty": 27.86
+    },
+    {
+      "year_part": "2016",
+      "state": "Bihar",
+      "avg_poverty": 33.66
+    },
+    {
+      "year_part": "2016",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.48
+    },
+    {
+      "year_part": "2016",
+      "state": "Odisha",
+      "avg_poverty": 27.7
+    },
+    {
+      "year_part": "2017",
+      "state": "Bihar",
+      "avg_poverty": 34.05
+    },
+    {
+      "year_part": "2017",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 30.26
+    },
+    {
+      "year_part": "2017",
+      "state": "Odisha",
+      "avg_poverty": 29.48
+    },
+    {
+      "year_part": "2018",
+      "state": "Bihar",
+      "avg_poverty": 35.1
+    },
+    {
+      "year_part": "2018",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.31
+    },
+    {
+      "year_part": "2018",
+      "state": "Odisha",
+      "avg_poverty": 28.19
+    },
+    {
+      "year_part": "2019",
+      "state": "Bihar",
+      "avg_poverty": 34.3
+    },
+    {
+      "year_part": "2019",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 30.75
+    },
+    {
+      "year_part": "2019",
+      "state": "Odisha",
+      "avg_poverty": 28.66
+    },
+    {
+      "year_part": "2020",
+      "state": "Bihar",
+      "avg_poverty": 34.16
+    },
+    {
+      "year_part": "2020",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 30.38
+    },
+    {
+      "year_part": "2020",
+      "state": "Odisha",
+      "avg_poverty": 28.18
+    },
+    {
+      "year_part": "2021",
+      "state": "Bihar",
+      "avg_poverty": 34.42
+    },
+    {
+      "year_part": "2021",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.68
+    },
+    {
+      "year_part": "2021",
+      "state": "Odisha",
+      "avg_poverty": 27.78
+    },
+    {
+      "year_part": "2022",
+      "state": "Bihar",
+      "avg_poverty": 33.4
+    },
+    {
+      "year_part": "2022",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.57
+    },
+    {
+      "year_part": "2022",
+      "state": "Odisha",
+      "avg_poverty": 28.01
+    },
+    {
+      "year_part": "2023",
+      "state": "Bihar",
+      "avg_poverty": 34.15
+    },
+    {
+      "year_part": "2023",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.42
+    },
+    {
+      "year_part": "2023",
+      "state": "Odisha",
+      "avg_poverty": 28.34
+    },
+    {
+      "year_part": "2024",
+      "state": "Bihar",
+      "avg_poverty": 33.98
+    },
+    {
+      "year_part": "2024",
+      "state": "Uttar Pradesh",
+      "avg_poverty": 29.91
+    },
+    {
+      "year_part": "2024",
+      "state": "Odisha",
+      "avg_poverty": 27.95
+    }
+  ],
+  "anomaly_summary": [
+    {
+      "indicator": "unemployment",
+      "total_anomalies": 8,
+      "spikes": 8,
+      "drops": 0,
+      "avg_abs_z": 3.42
+    },
+    {
+      "indicator": "iip_growth",
+      "total_anomalies": 7,
+      "spikes": 0,
+      "drops": 7,
+      "avg_abs_z": 3.46
+    },
+    {
+      "indicator": "cpi_inflation",
+      "total_anomalies": 1,
+      "spikes": 1,
+      "drops": 0,
+      "avg_abs_z": 2.54
+    }
+  ],
+  "all_anomalies": [
+    {
+      "id": 2,
+      "period": "2020-04",
+      "indicator": "unemployment",
+      "value": 16.12,
+      "z_score": 3.967450108606704,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 10,
+      "period": "2020-04",
+      "indicator": "iip_growth",
+      "value": -13.16,
+      "z_score": 3.2820195298503103,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 3,
+      "period": "2020-05",
+      "indicator": "unemployment",
+      "value": 15.9,
+      "z_score": 3.8720769749292834,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 11,
+      "period": "2020-05",
+      "indicator": "iip_growth",
+      "value": -13.89,
+      "z_score": 3.423764172396093,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 1,
+      "period": "2020-06",
+      "indicator": "cpi_inflation",
+      "value": 8.48,
+      "z_score": 2.5358833251280095,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 4,
+      "period": "2020-06",
+      "indicator": "unemployment",
+      "value": 16.41,
+      "z_score": 4.093169239363304,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 12,
+      "period": "2020-06",
+      "indicator": "iip_growth",
+      "value": -13.41,
+      "z_score": 3.3305622156536607,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 5,
+      "period": "2020-07",
+      "indicator": "unemployment",
+      "value": 14.79,
+      "z_score": 3.390876164102296,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 13,
+      "period": "2020-07",
+      "indicator": "iip_growth",
+      "value": -16.19,
+      "z_score": 3.870356881786915,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 6,
+      "period": "2020-08",
+      "indicator": "unemployment",
+      "value": 15.96,
+      "z_score": 3.89808782956858,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 14,
+      "period": "2020-08",
+      "indicator": "iip_growth",
+      "value": -17.04,
+      "z_score": 4.035402013518305,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 7,
+      "period": "2020-09",
+      "indicator": "unemployment",
+      "value": 16.23,
+      "z_score": 4.015136675445414,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 15,
+      "period": "2020-09",
+      "indicator": "iip_growth",
+      "value": -9.44,
+      "z_score": 2.559704365096459,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 8,
+      "period": "2020-10",
+      "indicator": "unemployment",
+      "value": 14.26,
+      "z_score": 3.16111361478851,
+      "anomaly_type": "Spike"
+    },
+    {
+      "id": 16,
+      "period": "2020-10",
+      "indicator": "iip_growth",
+      "value": -15.54,
+      "z_score": 3.744145898698204,
+      "anomaly_type": "Drop"
+    },
+    {
+      "id": 9,
+      "period": "2024-11",
+      "indicator": "unemployment",
+      "value": 9.15,
+      "z_score": 0.9458558280084203,
+      "anomaly_type": "Spike"
+    }
+  ],
+  "band_distribution": [
+    {
+      "stress_band": "Moderate",
+      "months": 58,
+      "pct": 48.3
+    },
+    {
+      "stress_band": "Low",
+      "months": 51,
+      "pct": 42.5
+    },
+    {
+      "stress_band": "Critical",
+      "months": 6,
+      "pct": 5.0
+    },
+    {
+      "stress_band": "High",
+      "months": 5,
+      "pct": 4.2
+    }
+  ],
+  "correlation_matrix": {
+    "cpi_inflation": {
+      "cpi_inflation": 1.0,
+      "unemployment": 0.485,
+      "fuel_price": 0.736,
+      "forex_usd_inr": 0.783,
+      "credit_growth": -0.114,
+      "iip_growth": -0.368,
+      "fiscal_deficit": 0.542
+    },
+    "unemployment": {
+      "cpi_inflation": 0.485,
+      "unemployment": 1.0,
+      "fuel_price": 0.378,
+      "forex_usd_inr": 0.298,
+      "credit_growth": -0.579,
+      "iip_growth": -0.807,
+      "fiscal_deficit": 0.909
+    },
+    "fuel_price": {
+      "cpi_inflation": 0.736,
+      "unemployment": 0.378,
+      "fuel_price": 1.0,
+      "forex_usd_inr": 0.901,
+      "credit_growth": -0.02,
+      "iip_growth": -0.245,
+      "fiscal_deficit": 0.454
+    },
+    "forex_usd_inr": {
+      "cpi_inflation": 0.783,
+      "unemployment": 0.298,
+      "fuel_price": 0.901,
+      "forex_usd_inr": 1.0,
+      "credit_growth": 0.095,
+      "iip_growth": -0.188,
+      "fiscal_deficit": 0.361
+    },
+    "credit_growth": {
+      "cpi_inflation": -0.114,
+      "unemployment": -0.579,
+      "fuel_price": -0.02,
+      "forex_usd_inr": 0.095,
+      "credit_growth": 1.0,
+      "iip_growth": 0.579,
+      "fiscal_deficit": -0.537
+    },
+    "iip_growth": {
+      "cpi_inflation": -0.368,
+      "unemployment": -0.807,
+      "fuel_price": -0.245,
+      "forex_usd_inr": -0.188,
+      "credit_growth": 0.579,
+      "iip_growth": 1.0,
+      "fiscal_deficit": -0.8
+    },
+    "fiscal_deficit": {
+      "cpi_inflation": 0.542,
+      "unemployment": 0.909,
+      "fuel_price": 0.454,
+      "forex_usd_inr": 0.361,
+      "credit_growth": -0.537,
+      "iip_growth": -0.8,
+      "fiscal_deficit": 1.0
+    }
+  },
+  "macro_raw": [
+    {
+      "id": 1,
+      "period": "2015-01",
+      "year": 2015,
+      "month": 1,
+      "cpi_inflation": 4.8,
+      "wpi_inflation": 3.71,
+      "fuel_price": 59.23,
+      "unemployment": 6.16,
+      "forex_usd_inr": 63.85,
+      "repo_rate": 6.48,
+      "food_index": 101.23,
+      "credit_growth": 11.93,
+      "fiscal_deficit": 3.53,
+      "iip_growth": 3.13
+    },
+    {
+      "id": 2,
+      "period": "2015-02",
+      "year": 2015,
+      "month": 2,
+      "cpi_inflation": 4.44,
+      "wpi_inflation": 2.21,
+      "fuel_price": 61.81,
+      "unemployment": 6.88,
+      "forex_usd_inr": 63.01,
+      "repo_rate": 5.97,
+      "food_index": 93.66,
+      "credit_growth": 13.03,
+      "fiscal_deficit": 3.67,
+      "iip_growth": 3.14
+    },
+    {
+      "id": 3,
+      "period": "2015-03",
+      "year": 2015,
+      "month": 3,
+      "cpi_inflation": 4.93,
+      "wpi_inflation": 4.31,
+      "fuel_price": 64.19,
+      "unemployment": 5.74,
+      "forex_usd_inr": 62.39,
+      "repo_rate": 6.5,
+      "food_index": 95.62,
+      "credit_growth": 10.35,
+      "fiscal_deficit": 3.45,
+      "iip_growth": 3.21
+    },
+    {
+      "id": 4,
+      "period": "2015-04",
+      "year": 2015,
+      "month": 4,
+      "cpi_inflation": 5.48,
+      "wpi_inflation": 1.81,
+      "fuel_price": 65.66,
+      "unemployment": 6.11,
+      "forex_usd_inr": 64.72,
+      "repo_rate": 6.64,
+      "food_index": 104.49,
+      "credit_growth": 12.62,
+      "fiscal_deficit": 3.55,
+      "iip_growth": 9.22
+    },
+    {
+      "id": 5,
+      "period": "2015-05",
+      "year": 2015,
+      "month": 5,
+      "cpi_inflation": 4.44,
+      "wpi_inflation": 3.63,
+      "fuel_price": 58.64,
+      "unemployment": 6.32,
+      "forex_usd_inr": 63.73,
+      "repo_rate": 6.36,
+      "food_index": 102.7,
+      "credit_growth": 12.32,
+      "fiscal_deficit": 3.4,
+      "iip_growth": 4.99
+    },
+    {
+      "id": 6,
+      "period": "2015-06",
+      "year": 2015,
+      "month": 6,
+      "cpi_inflation": 4.46,
+      "wpi_inflation": 5.1,
+      "fuel_price": 61.88,
+      "unemployment": 5.57,
+      "forex_usd_inr": 63.09,
+      "repo_rate": 6.79,
+      "food_index": 101.79,
+      "credit_growth": 12.82,
+      "fiscal_deficit": 3.71,
+      "iip_growth": 5.12
+    },
+    {
+      "id": 7,
+      "period": "2015-07",
+      "year": 2015,
+      "month": 7,
+      "cpi_inflation": 5.57,
+      "wpi_inflation": 2.26,
+      "fuel_price": 61.6,
+      "unemployment": 6.02,
+      "forex_usd_inr": 64.18,
+      "repo_rate": 5.99,
+      "food_index": 103.1,
+      "credit_growth": 12.53,
+      "fiscal_deficit": 3.29,
+      "iip_growth": 6.63
+    },
+    {
+      "id": 8,
+      "period": "2015-08",
+      "year": 2015,
+      "month": 8,
+      "cpi_inflation": 5.11,
+      "wpi_inflation": 2.67,
+      "fuel_price": 61.18,
+      "unemployment": 5.88,
+      "forex_usd_inr": 63.82,
+      "repo_rate": 5.85,
+      "food_index": 104.92,
+      "credit_growth": 15.8,
+      "fiscal_deficit": 3.79,
+      "iip_growth": 4.66
+    },
+    {
+      "id": 9,
+      "period": "2015-09",
+      "year": 2015,
+      "month": 9,
+      "cpi_inflation": 4.39,
+      "wpi_inflation": 3.29,
+      "fuel_price": 69.86,
+      "unemployment": 5.95,
+      "forex_usd_inr": 67.3,
+      "repo_rate": 5.68,
+      "food_index": 101.87,
+      "credit_growth": 11.18,
+      "fiscal_deficit": 3.43,
+      "iip_growth": 3.42
+    },
+    {
+      "id": 10,
+      "period": "2015-10",
+      "year": 2015,
+      "month": 10,
+      "cpi_inflation": 5.01,
+      "wpi_inflation": 2.77,
+      "fuel_price": 65.31,
+      "unemployment": 5.35,
+      "forex_usd_inr": 66.49,
+      "repo_rate": 6.66,
+      "food_index": 101.42,
+      "credit_growth": 11.35,
+      "fiscal_deficit": 3.15,
+      "iip_growth": 3.58
+    },
+    {
+      "id": 11,
+      "period": "2015-11",
+      "year": 2015,
+      "month": 11,
+      "cpi_inflation": 4.43,
+      "wpi_inflation": 1.86,
+      "fuel_price": 59.69,
+      "unemployment": 5.92,
+      "forex_usd_inr": 65.59,
+      "repo_rate": 6.4,
+      "food_index": 105.83,
+      "credit_growth": 11.23,
+      "fiscal_deficit": 3.47,
+      "iip_growth": 3.91
+    },
+    {
+      "id": 12,
+      "period": "2015-12",
+      "year": 2015,
+      "month": 12,
+      "cpi_inflation": 4.45,
+      "wpi_inflation": 3.34,
+      "fuel_price": 67.52,
+      "unemployment": 6.26,
+      "forex_usd_inr": 67.53,
+      "repo_rate": 6.19,
+      "food_index": 101.63,
+      "credit_growth": 11.35,
+      "fiscal_deficit": 3.31,
+      "iip_growth": 4.0
+    },
+    {
+      "id": 13,
+      "period": "2016-01",
+      "year": 2016,
+      "month": 1,
+      "cpi_inflation": 4.9,
+      "wpi_inflation": 2.35,
+      "fuel_price": 71.95,
+      "unemployment": 6.94,
+      "forex_usd_inr": 66.01,
+      "repo_rate": 6.28,
+      "food_index": 107.68,
+      "credit_growth": 11.25,
+      "fiscal_deficit": 3.62,
+      "iip_growth": 5.92
+    },
+    {
+      "id": 14,
+      "period": "2016-02",
+      "year": 2016,
+      "month": 2,
+      "cpi_inflation": 3.63,
+      "wpi_inflation": 3.75,
+      "fuel_price": 68.34,
+      "unemployment": 6.6,
+      "forex_usd_inr": 65.04,
+      "repo_rate": 5.86,
+      "food_index": 99.74,
+      "credit_growth": 14.0,
+      "fiscal_deficit": 3.32,
+      "iip_growth": 4.24
+    },
+    {
+      "id": 15,
+      "period": "2016-03",
+      "year": 2016,
+      "month": 3,
+      "cpi_inflation": 3.76,
+      "wpi_inflation": 2.53,
+      "fuel_price": 59.62,
+      "unemployment": 7.45,
+      "forex_usd_inr": 68.06,
+      "repo_rate": 6.92,
+      "food_index": 111.18,
+      "credit_growth": 14.37,
+      "fiscal_deficit": 3.37,
+      "iip_growth": 5.95
+    },
+    {
+      "id": 16,
+      "period": "2016-04",
+      "year": 2016,
+      "month": 4,
+      "cpi_inflation": 4.48,
+      "wpi_inflation": 4.77,
+      "fuel_price": 63.46,
+      "unemployment": 5.41,
+      "forex_usd_inr": 67.04,
+      "repo_rate": 6.23,
+      "food_index": 109.45,
+      "credit_growth": 11.4,
+      "fiscal_deficit": 3.09,
+      "iip_growth": 3.92
+    },
+    {
+      "id": 17,
+      "period": "2016-05",
+      "year": 2016,
+      "month": 5,
+      "cpi_inflation": 4.23,
+      "wpi_inflation": 2.7,
+      "fuel_price": 69.8,
+      "unemployment": 6.57,
+      "forex_usd_inr": 65.31,
+      "repo_rate": 6.22,
+      "food_index": 109.09,
+      "credit_growth": 11.02,
+      "fiscal_deficit": 3.38,
+      "iip_growth": 4.33
+    },
+    {
+      "id": 18,
+      "period": "2016-06",
+      "year": 2016,
+      "month": 6,
+      "cpi_inflation": 5.05,
+      "wpi_inflation": 3.14,
+      "fuel_price": 63.09,
+      "unemployment": 6.1,
+      "forex_usd_inr": 66.49,
+      "repo_rate": 6.4,
+      "food_index": 112.5,
+      "credit_growth": 12.99,
+      "fiscal_deficit": 2.99,
+      "iip_growth": -0.85
+    },
+    {
+      "id": 19,
+      "period": "2016-07",
+      "year": 2016,
+      "month": 7,
+      "cpi_inflation": 4.33,
+      "wpi_inflation": 4.19,
+      "fuel_price": 67.33,
+      "unemployment": 7.51,
+      "forex_usd_inr": 65.82,
+      "repo_rate": 6.32,
+      "food_index": 115.74,
+      "credit_growth": 11.47,
+      "fiscal_deficit": 3.16,
+      "iip_growth": 6.44
+    },
+    {
+      "id": 20,
+      "period": "2016-08",
+      "year": 2016,
+      "month": 8,
+      "cpi_inflation": 4.05,
+      "wpi_inflation": 2.37,
+      "fuel_price": 68.7,
+      "unemployment": 5.43,
+      "forex_usd_inr": 65.37,
+      "repo_rate": 6.24,
+      "food_index": 113.64,
+      "credit_growth": 13.27,
+      "fiscal_deficit": 3.63,
+      "iip_growth": 5.03
+    },
+    {
+      "id": 21,
+      "period": "2016-09",
+      "year": 2016,
+      "month": 9,
+      "cpi_inflation": 5.8,
+      "wpi_inflation": 3.71,
+      "fuel_price": 62.96,
+      "unemployment": 5.41,
+      "forex_usd_inr": 68.3,
+      "repo_rate": 5.93,
+      "food_index": 102.72,
+      "credit_growth": 12.64,
+      "fiscal_deficit": 3.64,
+      "iip_growth": 6.66
+    },
+    {
+      "id": 22,
+      "period": "2016-10",
+      "year": 2016,
+      "month": 10,
+      "cpi_inflation": 4.81,
+      "wpi_inflation": 4.71,
+      "fuel_price": 66.2,
+      "unemployment": 5.59,
+      "forex_usd_inr": 69.64,
+      "repo_rate": 6.3,
+      "food_index": 105.47,
+      "credit_growth": 10.08,
+      "fiscal_deficit": 3.57,
+      "iip_growth": -3.06
+    },
+    {
+      "id": 23,
+      "period": "2016-11",
+      "year": 2016,
+      "month": 11,
+      "cpi_inflation": 5.0,
+      "wpi_inflation": 2.11,
+      "fuel_price": 55.28,
+      "unemployment": 4.54,
+      "forex_usd_inr": 65.83,
+      "repo_rate": 6.72,
+      "food_index": 108.59,
+      "credit_growth": 14.69,
+      "fiscal_deficit": 3.3,
+      "iip_growth": 9.41
+    },
+    {
+      "id": 24,
+      "period": "2016-12",
+      "year": 2016,
+      "month": 12,
+      "cpi_inflation": 4.13,
+      "wpi_inflation": 3.75,
+      "fuel_price": 63.25,
+      "unemployment": 5.66,
+      "forex_usd_inr": 68.35,
+      "repo_rate": 6.56,
+      "food_index": 111.7,
+      "credit_growth": 15.08,
+      "fiscal_deficit": 3.49,
+      "iip_growth": 3.84
+    },
+    {
+      "id": 25,
+      "period": "2017-01",
+      "year": 2017,
+      "month": 1,
+      "cpi_inflation": 4.68,
+      "wpi_inflation": 3.84,
+      "fuel_price": 66.16,
+      "unemployment": 5.51,
+      "forex_usd_inr": 67.05,
+      "repo_rate": 6.63,
+      "food_index": 114.17,
+      "credit_growth": 11.48,
+      "fiscal_deficit": 3.5,
+      "iip_growth": 6.97
+    },
+    {
+      "id": 26,
+      "period": "2017-02",
+      "year": 2017,
+      "month": 2,
+      "cpi_inflation": 5.09,
+      "wpi_inflation": 4.33,
+      "fuel_price": 62.88,
+      "unemployment": 6.16,
+      "forex_usd_inr": 67.41,
+      "repo_rate": 5.99,
+      "food_index": 109.7,
+      "credit_growth": 11.84,
+      "fiscal_deficit": 3.27,
+      "iip_growth": 1.61
+    },
+    {
+      "id": 27,
+      "period": "2017-03",
+      "year": 2017,
+      "month": 3,
+      "cpi_inflation": 4.36,
+      "wpi_inflation": 2.54,
+      "fuel_price": 73.18,
+      "unemployment": 6.3,
+      "forex_usd_inr": 67.44,
+      "repo_rate": 5.84,
+      "food_index": 113.86,
+      "credit_growth": 12.87,
+      "fiscal_deficit": 3.81,
+      "iip_growth": 5.75
+    },
+    {
+      "id": 28,
+      "period": "2017-04",
+      "year": 2017,
+      "month": 4,
+      "cpi_inflation": 5.29,
+      "wpi_inflation": 2.49,
+      "fuel_price": 62.67,
+      "unemployment": 7.39,
+      "forex_usd_inr": 67.27,
+      "repo_rate": 6.1,
+      "food_index": 110.59,
+      "credit_growth": 12.96,
+      "fiscal_deficit": 3.69,
+      "iip_growth": 1.59
+    },
+    {
+      "id": 29,
+      "period": "2017-05",
+      "year": 2017,
+      "month": 5,
+      "cpi_inflation": 4.73,
+      "wpi_inflation": 4.18,
+      "fuel_price": 66.34,
+      "unemployment": 6.75,
+      "forex_usd_inr": 68.53,
+      "repo_rate": 6.15,
+      "food_index": 111.67,
+      "credit_growth": 13.46,
+      "fiscal_deficit": 3.47,
+      "iip_growth": 2.68
+    },
+    {
+      "id": 30,
+      "period": "2017-06",
+      "year": 2017,
+      "month": 6,
+      "cpi_inflation": 4.93,
+      "wpi_inflation": 4.0,
+      "fuel_price": 68.55,
+      "unemployment": 5.69,
+      "forex_usd_inr": 67.63,
+      "repo_rate": 6.46,
+      "food_index": 109.0,
+      "credit_growth": 15.5,
+      "fiscal_deficit": 3.53,
+      "iip_growth": 9.03
+    },
+    {
+      "id": 31,
+      "period": "2017-07",
+      "year": 2017,
+      "month": 7,
+      "cpi_inflation": 4.77,
+      "wpi_inflation": 3.98,
+      "fuel_price": 73.35,
+      "unemployment": 5.47,
+      "forex_usd_inr": 69.11,
+      "repo_rate": 5.62,
+      "food_index": 111.43,
+      "credit_growth": 12.24,
+      "fiscal_deficit": 3.57,
+      "iip_growth": 3.78
+    },
+    {
+      "id": 32,
+      "period": "2017-08",
+      "year": 2017,
+      "month": 8,
+      "cpi_inflation": 6.26,
+      "wpi_inflation": 4.09,
+      "fuel_price": 63.49,
+      "unemployment": 6.46,
+      "forex_usd_inr": 68.89,
+      "repo_rate": 6.58,
+      "food_index": 110.22,
+      "credit_growth": 11.32,
+      "fiscal_deficit": 3.12,
+      "iip_growth": 4.8
+    },
+    {
+      "id": 33,
+      "period": "2017-09",
+      "year": 2017,
+      "month": 9,
+      "cpi_inflation": 5.16,
+      "wpi_inflation": 3.19,
+      "fuel_price": 72.79,
+      "unemployment": 5.2,
+      "forex_usd_inr": 68.82,
+      "repo_rate": 6.07,
+      "food_index": 112.23,
+      "credit_growth": 10.47,
+      "fiscal_deficit": 3.49,
+      "iip_growth": 6.44
+    },
+    {
+      "id": 34,
+      "period": "2017-10",
+      "year": 2017,
+      "month": 10,
+      "cpi_inflation": 4.56,
+      "wpi_inflation": 4.04,
+      "fuel_price": 68.97,
+      "unemployment": 7.41,
+      "forex_usd_inr": 68.18,
+      "repo_rate": 5.98,
+      "food_index": 120.85,
+      "credit_growth": 11.46,
+      "fiscal_deficit": 3.4,
+      "iip_growth": 5.52
+    },
+    {
+      "id": 35,
+      "period": "2017-11",
+      "year": 2017,
+      "month": 11,
+      "cpi_inflation": 5.71,
+      "wpi_inflation": 4.12,
+      "fuel_price": 65.71,
+      "unemployment": 6.97,
+      "forex_usd_inr": 68.74,
+      "repo_rate": 5.8,
+      "food_index": 113.35,
+      "credit_growth": 12.52,
+      "fiscal_deficit": 3.34,
+      "iip_growth": 4.66
+    },
+    {
+      "id": 36,
+      "period": "2017-12",
+      "year": 2017,
+      "month": 12,
+      "cpi_inflation": 4.5,
+      "wpi_inflation": 3.24,
+      "fuel_price": 70.97,
+      "unemployment": 5.82,
+      "forex_usd_inr": 70.49,
+      "repo_rate": 5.61,
+      "food_index": 128.18,
+      "credit_growth": 15.28,
+      "fiscal_deficit": 3.49,
+      "iip_growth": 5.21
+    },
+    {
+      "id": 37,
+      "period": "2018-01",
+      "year": 2018,
+      "month": 1,
+      "cpi_inflation": 5.38,
+      "wpi_inflation": 5.59,
+      "fuel_price": 70.26,
+      "unemployment": 4.96,
+      "forex_usd_inr": 70.35,
+      "repo_rate": 6.35,
+      "food_index": 120.12,
+      "credit_growth": 11.83,
+      "fiscal_deficit": 3.91,
+      "iip_growth": 10.31
+    },
+    {
+      "id": 38,
+      "period": "2018-02",
+      "year": 2018,
+      "month": 2,
+      "cpi_inflation": 4.1,
+      "wpi_inflation": 4.36,
+      "fuel_price": 67.67,
+      "unemployment": 7.12,
+      "forex_usd_inr": 68.73,
+      "repo_rate": 6.12,
+      "food_index": 119.39,
+      "credit_growth": 12.96,
+      "fiscal_deficit": 3.68,
+      "iip_growth": 4.17
+    },
+    {
+      "id": 39,
+      "period": "2018-03",
+      "year": 2018,
+      "month": 3,
+      "cpi_inflation": 4.5,
+      "wpi_inflation": 2.89,
+      "fuel_price": 70.23,
+      "unemployment": 6.1,
+      "forex_usd_inr": 70.19,
+      "repo_rate": 5.7,
+      "food_index": 115.73,
+      "credit_growth": 12.61,
+      "fiscal_deficit": 3.45,
+      "iip_growth": 4.82
+    },
+    {
+      "id": 40,
+      "period": "2018-04",
+      "year": 2018,
+      "month": 4,
+      "cpi_inflation": 5.44,
+      "wpi_inflation": 4.57,
+      "fuel_price": 68.84,
+      "unemployment": 7.06,
+      "forex_usd_inr": 71.13,
+      "repo_rate": 5.7,
+      "food_index": 122.47,
+      "credit_growth": 14.44,
+      "fiscal_deficit": 3.68,
+      "iip_growth": 6.95
+    },
+    {
+      "id": 41,
+      "period": "2018-05",
+      "year": 2018,
+      "month": 5,
+      "cpi_inflation": 5.78,
+      "wpi_inflation": 3.13,
+      "fuel_price": 70.8,
+      "unemployment": 5.09,
+      "forex_usd_inr": 68.38,
+      "repo_rate": 5.98,
+      "food_index": 117.87,
+      "credit_growth": 16.46,
+      "fiscal_deficit": 3.85,
+      "iip_growth": 7.1
+    },
+    {
+      "id": 42,
+      "period": "2018-06",
+      "year": 2018,
+      "month": 6,
+      "cpi_inflation": 5.46,
+      "wpi_inflation": 4.74,
+      "fuel_price": 72.93,
+      "unemployment": 5.79,
+      "forex_usd_inr": 71.2,
+      "repo_rate": 6.58,
+      "food_index": 121.16,
+      "credit_growth": 11.89,
+      "fiscal_deficit": 3.76,
+      "iip_growth": 7.31
+    },
+    {
+      "id": 43,
+      "period": "2018-07",
+      "year": 2018,
+      "month": 7,
+      "cpi_inflation": 5.31,
+      "wpi_inflation": 5.1,
+      "fuel_price": 76.37,
+      "unemployment": 6.23,
+      "forex_usd_inr": 69.91,
+      "repo_rate": 6.0,
+      "food_index": 131.42,
+      "credit_growth": 11.97,
+      "fiscal_deficit": 3.59,
+      "iip_growth": 5.95
+    },
+    {
+      "id": 44,
+      "period": "2018-08",
+      "year": 2018,
+      "month": 8,
+      "cpi_inflation": 5.22,
+      "wpi_inflation": 3.35,
+      "fuel_price": 66.7,
+      "unemployment": 6.27,
+      "forex_usd_inr": 71.55,
+      "repo_rate": 5.62,
+      "food_index": 121.3,
+      "credit_growth": 14.29,
+      "fiscal_deficit": 3.45,
+      "iip_growth": 1.5
+    },
+    {
+      "id": 45,
+      "period": "2018-09",
+      "year": 2018,
+      "month": 9,
+      "cpi_inflation": 4.54,
+      "wpi_inflation": 4.98,
+      "fuel_price": 78.71,
+      "unemployment": 5.93,
+      "forex_usd_inr": 70.11,
+      "repo_rate": 5.99,
+      "food_index": 126.78,
+      "credit_growth": 13.76,
+      "fiscal_deficit": 3.72,
+      "iip_growth": 8.45
+    },
+    {
+      "id": 46,
+      "period": "2018-10",
+      "year": 2018,
+      "month": 10,
+      "cpi_inflation": 5.01,
+      "wpi_inflation": 4.51,
+      "fuel_price": 64.62,
+      "unemployment": 6.69,
+      "forex_usd_inr": 69.02,
+      "repo_rate": 5.98,
+      "food_index": 119.88,
+      "credit_growth": 15.53,
+      "fiscal_deficit": 3.67,
+      "iip_growth": 1.51
+    },
+    {
+      "id": 47,
+      "period": "2018-11",
+      "year": 2018,
+      "month": 11,
+      "cpi_inflation": 5.19,
+      "wpi_inflation": 4.9,
+      "fuel_price": 71.13,
+      "unemployment": 5.52,
+      "forex_usd_inr": 69.39,
+      "repo_rate": 5.25,
+      "food_index": 123.05,
+      "credit_growth": 13.65,
+      "fiscal_deficit": 3.77,
+      "iip_growth": 5.14
+    },
+    {
+      "id": 48,
+      "period": "2018-12",
+      "year": 2018,
+      "month": 12,
+      "cpi_inflation": 6.12,
+      "wpi_inflation": 5.89,
+      "fuel_price": 73.93,
+      "unemployment": 6.17,
+      "forex_usd_inr": 71.56,
+      "repo_rate": 6.04,
+      "food_index": 130.78,
+      "credit_growth": 12.25,
+      "fiscal_deficit": 3.72,
+      "iip_growth": 2.51
+    },
+    {
+      "id": 49,
+      "period": "2019-01",
+      "year": 2019,
+      "month": 1,
+      "cpi_inflation": 5.71,
+      "wpi_inflation": 3.99,
+      "fuel_price": 73.07,
+      "unemployment": 6.37,
+      "forex_usd_inr": 71.98,
+      "repo_rate": 5.98,
+      "food_index": 121.69,
+      "credit_growth": 13.69,
+      "fiscal_deficit": 3.81,
+      "iip_growth": 4.24
+    },
+    {
+      "id": 50,
+      "period": "2019-02",
+      "year": 2019,
+      "month": 2,
+      "cpi_inflation": 4.47,
+      "wpi_inflation": 3.56,
+      "fuel_price": 70.11,
+      "unemployment": 6.65,
+      "forex_usd_inr": 70.74,
+      "repo_rate": 6.25,
+      "food_index": 131.96,
+      "credit_growth": 14.49,
+      "fiscal_deficit": 3.5,
+      "iip_growth": 5.23
+    },
+    {
+      "id": 51,
+      "period": "2019-03",
+      "year": 2019,
+      "month": 3,
+      "cpi_inflation": 5.74,
+      "wpi_inflation": 3.46,
+      "fuel_price": 71.78,
+      "unemployment": 6.8,
+      "forex_usd_inr": 72.75,
+      "repo_rate": 6.59,
+      "food_index": 128.04,
+      "credit_growth": 14.07,
+      "fiscal_deficit": 3.87,
+      "iip_growth": 5.22
+    },
+    {
+      "id": 52,
+      "period": "2019-04",
+      "year": 2019,
+      "month": 4,
+      "cpi_inflation": 5.34,
+      "wpi_inflation": 3.55,
+      "fuel_price": 70.99,
+      "unemployment": 5.53,
+      "forex_usd_inr": 70.15,
+      "repo_rate": 6.37,
+      "food_index": 123.46,
+      "credit_growth": 13.62,
+      "fiscal_deficit": 3.65,
+      "iip_growth": 5.48
+    },
+    {
+      "id": 53,
+      "period": "2019-05",
+      "year": 2019,
+      "month": 5,
+      "cpi_inflation": 5.19,
+      "wpi_inflation": 4.24,
+      "fuel_price": 70.86,
+      "unemployment": 5.25,
+      "forex_usd_inr": 72.22,
+      "repo_rate": 5.95,
+      "food_index": 128.75,
+      "credit_growth": 14.47,
+      "fiscal_deficit": 4.03,
+      "iip_growth": 8.47
+    },
+    {
+      "id": 54,
+      "period": "2019-06",
+      "year": 2019,
+      "month": 6,
+      "cpi_inflation": 5.98,
+      "wpi_inflation": 4.64,
+      "fuel_price": 76.11,
+      "unemployment": 7.23,
+      "forex_usd_inr": 71.01,
+      "repo_rate": 5.7,
+      "food_index": 130.61,
+      "credit_growth": 14.64,
+      "fiscal_deficit": 3.48,
+      "iip_growth": 5.58
+    },
+    {
+      "id": 55,
+      "period": "2019-07",
+      "year": 2019,
+      "month": 7,
+      "cpi_inflation": 6.25,
+      "wpi_inflation": 4.61,
+      "fuel_price": 74.59,
+      "unemployment": 6.58,
+      "forex_usd_inr": 71.84,
+      "repo_rate": 6.8,
+      "food_index": 129.71,
+      "credit_growth": 14.98,
+      "fiscal_deficit": 3.97,
+      "iip_growth": 3.84
+    },
+    {
+      "id": 56,
+      "period": "2019-08",
+      "year": 2019,
+      "month": 8,
+      "cpi_inflation": 6.21,
+      "wpi_inflation": 5.13,
+      "fuel_price": 71.13,
+      "unemployment": 5.83,
+      "forex_usd_inr": 72.84,
+      "repo_rate": 6.04,
+      "food_index": 121.45,
+      "credit_growth": 13.9,
+      "fiscal_deficit": 3.67,
+      "iip_growth": 6.87
+    },
+    {
+      "id": 57,
+      "period": "2019-09",
+      "year": 2019,
+      "month": 9,
+      "cpi_inflation": 5.17,
+      "wpi_inflation": 4.42,
+      "fuel_price": 76.91,
+      "unemployment": 7.45,
+      "forex_usd_inr": 71.91,
+      "repo_rate": 6.02,
+      "food_index": 125.33,
+      "credit_growth": 12.69,
+      "fiscal_deficit": 3.51,
+      "iip_growth": 7.44
+    },
+    {
+      "id": 58,
+      "period": "2019-10",
+      "year": 2019,
+      "month": 10,
+      "cpi_inflation": 5.51,
+      "wpi_inflation": 5.75,
+      "fuel_price": 75.05,
+      "unemployment": 6.46,
+      "forex_usd_inr": 72.64,
+      "repo_rate": 6.0,
+      "food_index": 127.75,
+      "credit_growth": 13.18,
+      "fiscal_deficit": 3.54,
+      "iip_growth": 1.41
+    },
+    {
+      "id": 59,
+      "period": "2019-11",
+      "year": 2019,
+      "month": 11,
+      "cpi_inflation": 5.92,
+      "wpi_inflation": 4.22,
+      "fuel_price": 77.03,
+      "unemployment": 7.21,
+      "forex_usd_inr": 74.47,
+      "repo_rate": 6.07,
+      "food_index": 128.95,
+      "credit_growth": 14.78,
+      "fiscal_deficit": 3.58,
+      "iip_growth": 5.98
+    },
+    {
+      "id": 60,
+      "period": "2019-12",
+      "year": 2019,
+      "month": 12,
+      "cpi_inflation": 6.32,
+      "wpi_inflation": 6.94,
+      "fuel_price": 76.6,
+      "unemployment": 6.44,
+      "forex_usd_inr": 72.73,
+      "repo_rate": 5.96,
+      "food_index": 132.23,
+      "credit_growth": 11.77,
+      "fiscal_deficit": 3.73,
+      "iip_growth": 6.25
+    },
+    {
+      "id": 61,
+      "period": "2020-01",
+      "year": 2020,
+      "month": 1,
+      "cpi_inflation": 5.47,
+      "wpi_inflation": 5.08,
+      "fuel_price": 71.7,
+      "unemployment": 7.85,
+      "forex_usd_inr": 74.58,
+      "repo_rate": 5.83,
+      "food_index": 130.96,
+      "credit_growth": 13.56,
+      "fiscal_deficit": 3.76,
+      "iip_growth": 3.76
+    },
+    {
+      "id": 62,
+      "period": "2020-02",
+      "year": 2020,
+      "month": 2,
+      "cpi_inflation": 5.67,
+      "wpi_inflation": 3.77,
+      "fuel_price": 72.85,
+      "unemployment": 7.64,
+      "forex_usd_inr": 72.38,
+      "repo_rate": 5.83,
+      "food_index": 125.41,
+      "credit_growth": 12.44,
+      "fiscal_deficit": 3.54,
+      "iip_growth": 7.95
+    },
+    {
+      "id": 63,
+      "period": "2020-03",
+      "year": 2020,
+      "month": 3,
+      "cpi_inflation": 5.14,
+      "wpi_inflation": 3.6,
+      "fuel_price": 77.64,
+      "unemployment": 6.25,
+      "forex_usd_inr": 74.53,
+      "repo_rate": 5.98,
+      "food_index": 132.78,
+      "credit_growth": 13.09,
+      "fiscal_deficit": 3.66,
+      "iip_growth": 4.15
+    },
+    {
+      "id": 64,
+      "period": "2020-04",
+      "year": 2020,
+      "month": 4,
+      "cpi_inflation": 6.91,
+      "wpi_inflation": 7.52,
+      "fuel_price": 85.37,
+      "unemployment": 16.12,
+      "forex_usd_inr": 79.79,
+      "repo_rate": 4.0,
+      "food_index": 149.21,
+      "credit_growth": 8.98,
+      "fiscal_deficit": 6.89,
+      "iip_growth": -13.16
+    },
+    {
+      "id": 65,
+      "period": "2020-05",
+      "year": 2020,
+      "month": 5,
+      "cpi_inflation": 8.13,
+      "wpi_inflation": 6.91,
+      "fuel_price": 83.37,
+      "unemployment": 15.9,
+      "forex_usd_inr": 75.25,
+      "repo_rate": 4.0,
+      "food_index": 149.51,
+      "credit_growth": 7.36,
+      "fiscal_deficit": 6.81,
+      "iip_growth": -13.89
+    },
+    {
+      "id": 66,
+      "period": "2020-06",
+      "year": 2020,
+      "month": 6,
+      "cpi_inflation": 8.48,
+      "wpi_inflation": 7.78,
+      "fuel_price": 84.07,
+      "unemployment": 16.41,
+      "forex_usd_inr": 77.42,
+      "repo_rate": 4.01,
+      "food_index": 152.1,
+      "credit_growth": 7.16,
+      "fiscal_deficit": 6.56,
+      "iip_growth": -13.41
+    },
+    {
+      "id": 67,
+      "period": "2020-07",
+      "year": 2020,
+      "month": 7,
+      "cpi_inflation": 7.64,
+      "wpi_inflation": 7.59,
+      "fuel_price": 88.34,
+      "unemployment": 14.79,
+      "forex_usd_inr": 79.23,
+      "repo_rate": 4.0,
+      "food_index": 151.61,
+      "credit_growth": 5.07,
+      "fiscal_deficit": 6.48,
+      "iip_growth": -16.19
+    },
+    {
+      "id": 68,
+      "period": "2020-08",
+      "year": 2020,
+      "month": 8,
+      "cpi_inflation": 8.31,
+      "wpi_inflation": 7.12,
+      "fuel_price": 82.01,
+      "unemployment": 15.96,
+      "forex_usd_inr": 78.45,
+      "repo_rate": 4.42,
+      "food_index": 150.62,
+      "credit_growth": 8.25,
+      "fiscal_deficit": 6.51,
+      "iip_growth": -17.04
+    },
+    {
+      "id": 69,
+      "period": "2020-09",
+      "year": 2020,
+      "month": 9,
+      "cpi_inflation": 7.95,
+      "wpi_inflation": 6.45,
+      "fuel_price": 86.2,
+      "unemployment": 16.23,
+      "forex_usd_inr": 79.3,
+      "repo_rate": 5.17,
+      "food_index": 149.01,
+      "credit_growth": 8.11,
+      "fiscal_deficit": 6.61,
+      "iip_growth": -9.44
+    },
+    {
+      "id": 70,
+      "period": "2020-10",
+      "year": 2020,
+      "month": 10,
+      "cpi_inflation": 5.56,
+      "wpi_inflation": 3.38,
+      "fuel_price": 83.79,
+      "unemployment": 14.26,
+      "forex_usd_inr": 78.29,
+      "repo_rate": 6.29,
+      "food_index": 143.15,
+      "credit_growth": 10.4,
+      "fiscal_deficit": 6.29,
+      "iip_growth": -15.54
+    },
+    {
+      "id": 71,
+      "period": "2020-11",
+      "year": 2020,
+      "month": 11,
+      "cpi_inflation": 6.19,
+      "wpi_inflation": 4.36,
+      "fuel_price": 75.94,
+      "unemployment": 5.68,
+      "forex_usd_inr": 79.28,
+      "repo_rate": 6.33,
+      "food_index": 137.01,
+      "credit_growth": 12.71,
+      "fiscal_deficit": 3.64,
+      "iip_growth": 2.11
+    },
+    {
+      "id": 72,
+      "period": "2020-12",
+      "year": 2020,
+      "month": 12,
+      "cpi_inflation": 6.91,
+      "wpi_inflation": 5.56,
+      "fuel_price": 80.76,
+      "unemployment": 5.09,
+      "forex_usd_inr": 79.15,
+      "repo_rate": 5.33,
+      "food_index": 136.63,
+      "credit_growth": 13.52,
+      "fiscal_deficit": 3.36,
+      "iip_growth": -0.79
+    },
+    {
+      "id": 73,
+      "period": "2021-01",
+      "year": 2021,
+      "month": 1,
+      "cpi_inflation": 5.99,
+      "wpi_inflation": 5.01,
+      "fuel_price": 80.02,
+      "unemployment": 6.34,
+      "forex_usd_inr": 76.9,
+      "repo_rate": 5.84,
+      "food_index": 137.39,
+      "credit_growth": 13.58,
+      "fiscal_deficit": 3.78,
+      "iip_growth": 3.01
+    },
+    {
+      "id": 74,
+      "period": "2021-02",
+      "year": 2021,
+      "month": 2,
+      "cpi_inflation": 6.97,
+      "wpi_inflation": 3.72,
+      "fuel_price": 80.18,
+      "unemployment": 7.04,
+      "forex_usd_inr": 75.96,
+      "repo_rate": 5.83,
+      "food_index": 131.7,
+      "credit_growth": 15.59,
+      "fiscal_deficit": 3.84,
+      "iip_growth": 1.31
+    },
+    {
+      "id": 75,
+      "period": "2021-03",
+      "year": 2021,
+      "month": 3,
+      "cpi_inflation": 4.48,
+      "wpi_inflation": 5.02,
+      "fuel_price": 82.12,
+      "unemployment": 7.6,
+      "forex_usd_inr": 76.22,
+      "repo_rate": 5.52,
+      "food_index": 132.99,
+      "credit_growth": 13.1,
+      "fiscal_deficit": 3.61,
+      "iip_growth": 8.73
+    },
+    {
+      "id": 76,
+      "period": "2021-04",
+      "year": 2021,
+      "month": 4,
+      "cpi_inflation": 6.57,
+      "wpi_inflation": 5.24,
+      "fuel_price": 77.83,
+      "unemployment": 6.61,
+      "forex_usd_inr": 75.48,
+      "repo_rate": 5.7,
+      "food_index": 142.03,
+      "credit_growth": 13.68,
+      "fiscal_deficit": 4.03,
+      "iip_growth": 7.15
+    },
+    {
+      "id": 77,
+      "period": "2021-05",
+      "year": 2021,
+      "month": 5,
+      "cpi_inflation": 6.15,
+      "wpi_inflation": 4.12,
+      "fuel_price": 80.35,
+      "unemployment": 7.71,
+      "forex_usd_inr": 75.55,
+      "repo_rate": 5.6,
+      "food_index": 138.16,
+      "credit_growth": 14.19,
+      "fiscal_deficit": 3.47,
+      "iip_growth": 2.92
+    },
+    {
+      "id": 78,
+      "period": "2021-06",
+      "year": 2021,
+      "month": 6,
+      "cpi_inflation": 5.94,
+      "wpi_inflation": 5.08,
+      "fuel_price": 77.09,
+      "unemployment": 5.61,
+      "forex_usd_inr": 75.78,
+      "repo_rate": 6.45,
+      "food_index": 141.55,
+      "credit_growth": 13.57,
+      "fiscal_deficit": 3.43,
+      "iip_growth": 10.28
+    },
+    {
+      "id": 79,
+      "period": "2021-07",
+      "year": 2021,
+      "month": 7,
+      "cpi_inflation": 6.19,
+      "wpi_inflation": 5.02,
+      "fuel_price": 79.52,
+      "unemployment": 5.39,
+      "forex_usd_inr": 76.93,
+      "repo_rate": 6.2,
+      "food_index": 139.44,
+      "credit_growth": 12.64,
+      "fiscal_deficit": 3.77,
+      "iip_growth": 7.11
+    },
+    {
+      "id": 80,
+      "period": "2021-08",
+      "year": 2021,
+      "month": 8,
+      "cpi_inflation": 4.97,
+      "wpi_inflation": 3.96,
+      "fuel_price": 78.14,
+      "unemployment": 6.56,
+      "forex_usd_inr": 76.11,
+      "repo_rate": 6.3,
+      "food_index": 139.95,
+      "credit_growth": 13.62,
+      "fiscal_deficit": 3.94,
+      "iip_growth": 3.85
+    },
+    {
+      "id": 81,
+      "period": "2021-09",
+      "year": 2021,
+      "month": 9,
+      "cpi_inflation": 6.05,
+      "wpi_inflation": 5.34,
+      "fuel_price": 79.15,
+      "unemployment": 6.88,
+      "forex_usd_inr": 77.12,
+      "repo_rate": 6.13,
+      "food_index": 144.09,
+      "credit_growth": 14.95,
+      "fiscal_deficit": 4.07,
+      "iip_growth": -1.58
+    },
+    {
+      "id": 82,
+      "period": "2021-10",
+      "year": 2021,
+      "month": 10,
+      "cpi_inflation": 6.42,
+      "wpi_inflation": 5.55,
+      "fuel_price": 81.1,
+      "unemployment": 6.59,
+      "forex_usd_inr": 79.42,
+      "repo_rate": 5.57,
+      "food_index": 138.78,
+      "credit_growth": 11.82,
+      "fiscal_deficit": 3.65,
+      "iip_growth": 10.41
+    },
+    {
+      "id": 83,
+      "period": "2021-11",
+      "year": 2021,
+      "month": 11,
+      "cpi_inflation": 7.11,
+      "wpi_inflation": 6.04,
+      "fuel_price": 76.36,
+      "unemployment": 5.18,
+      "forex_usd_inr": 78.14,
+      "repo_rate": 5.75,
+      "food_index": 141.73,
+      "credit_growth": 13.58,
+      "fiscal_deficit": 3.96,
+      "iip_growth": 1.22
+    },
+    {
+      "id": 84,
+      "period": "2021-12",
+      "year": 2021,
+      "month": 12,
+      "cpi_inflation": 5.93,
+      "wpi_inflation": 6.04,
+      "fuel_price": 86.76,
+      "unemployment": 6.57,
+      "forex_usd_inr": 76.86,
+      "repo_rate": 6.05,
+      "food_index": 140.0,
+      "credit_growth": 12.34,
+      "fiscal_deficit": 3.74,
+      "iip_growth": 0.58
+    },
+    {
+      "id": 85,
+      "period": "2022-01",
+      "year": 2022,
+      "month": 1,
+      "cpi_inflation": 5.78,
+      "wpi_inflation": 3.88,
+      "fuel_price": 76.13,
+      "unemployment": 5.73,
+      "forex_usd_inr": 78.85,
+      "repo_rate": 5.53,
+      "food_index": 140.61,
+      "credit_growth": 15.2,
+      "fiscal_deficit": 3.72,
+      "iip_growth": 7.26
+    },
+    {
+      "id": 86,
+      "period": "2022-02",
+      "year": 2022,
+      "month": 2,
+      "cpi_inflation": 5.98,
+      "wpi_inflation": 4.3,
+      "fuel_price": 75.61,
+      "unemployment": 7.13,
+      "forex_usd_inr": 77.08,
+      "repo_rate": 6.11,
+      "food_index": 141.62,
+      "credit_growth": 11.14,
+      "fiscal_deficit": 3.93,
+      "iip_growth": 10.81
+    },
+    {
+      "id": 87,
+      "period": "2022-03",
+      "year": 2022,
+      "month": 3,
+      "cpi_inflation": 6.86,
+      "wpi_inflation": 5.63,
+      "fuel_price": 84.12,
+      "unemployment": 6.92,
+      "forex_usd_inr": 75.29,
+      "repo_rate": 5.82,
+      "food_index": 144.25,
+      "credit_growth": 12.61,
+      "fiscal_deficit": 3.89,
+      "iip_growth": 8.18
+    },
+    {
+      "id": 88,
+      "period": "2022-04",
+      "year": 2022,
+      "month": 4,
+      "cpi_inflation": 6.52,
+      "wpi_inflation": 5.66,
+      "fuel_price": 83.05,
+      "unemployment": 6.02,
+      "forex_usd_inr": 76.68,
+      "repo_rate": 5.77,
+      "food_index": 141.95,
+      "credit_growth": 14.03,
+      "fiscal_deficit": 3.45,
+      "iip_growth": 6.14
+    },
+    {
+      "id": 89,
+      "period": "2022-05",
+      "year": 2022,
+      "month": 5,
+      "cpi_inflation": 6.03,
+      "wpi_inflation": 5.68,
+      "fuel_price": 82.67,
+      "unemployment": 6.33,
+      "forex_usd_inr": 75.81,
+      "repo_rate": 6.09,
+      "food_index": 149.39,
+      "credit_growth": 15.83,
+      "fiscal_deficit": 4.07,
+      "iip_growth": 6.23
+    },
+    {
+      "id": 90,
+      "period": "2022-06",
+      "year": 2022,
+      "month": 6,
+      "cpi_inflation": 6.68,
+      "wpi_inflation": 8.71,
+      "fuel_price": 82.9,
+      "unemployment": 5.96,
+      "forex_usd_inr": 77.79,
+      "repo_rate": 6.01,
+      "food_index": 141.3,
+      "credit_growth": 13.4,
+      "fiscal_deficit": 4.05,
+      "iip_growth": 6.88
+    },
+    {
+      "id": 91,
+      "period": "2022-07",
+      "year": 2022,
+      "month": 7,
+      "cpi_inflation": 6.45,
+      "wpi_inflation": 5.78,
+      "fuel_price": 80.86,
+      "unemployment": 6.66,
+      "forex_usd_inr": 78.39,
+      "repo_rate": 5.76,
+      "food_index": 144.63,
+      "credit_growth": 12.68,
+      "fiscal_deficit": 3.65,
+      "iip_growth": 6.65
+    },
+    {
+      "id": 92,
+      "period": "2022-08",
+      "year": 2022,
+      "month": 8,
+      "cpi_inflation": 6.99,
+      "wpi_inflation": 6.32,
+      "fuel_price": 77.98,
+      "unemployment": 7.39,
+      "forex_usd_inr": 80.54,
+      "repo_rate": 6.22,
+      "food_index": 144.12,
+      "credit_growth": 16.35,
+      "fiscal_deficit": 3.86,
+      "iip_growth": 5.47
+    },
+    {
+      "id": 93,
+      "period": "2022-09",
+      "year": 2022,
+      "month": 9,
+      "cpi_inflation": 6.01,
+      "wpi_inflation": 6.18,
+      "fuel_price": 81.59,
+      "unemployment": 6.04,
+      "forex_usd_inr": 79.08,
+      "repo_rate": 5.54,
+      "food_index": 152.17,
+      "credit_growth": 11.37,
+      "fiscal_deficit": 3.89,
+      "iip_growth": 5.03
+    },
+    {
+      "id": 94,
+      "period": "2022-10",
+      "year": 2022,
+      "month": 10,
+      "cpi_inflation": 6.26,
+      "wpi_inflation": 5.93,
+      "fuel_price": 79.17,
+      "unemployment": 7.09,
+      "forex_usd_inr": 78.59,
+      "repo_rate": 6.04,
+      "food_index": 147.68,
+      "credit_growth": 10.26,
+      "fiscal_deficit": 3.84,
+      "iip_growth": 4.63
+    },
+    {
+      "id": 95,
+      "period": "2022-11",
+      "year": 2022,
+      "month": 11,
+      "cpi_inflation": 6.24,
+      "wpi_inflation": 5.09,
+      "fuel_price": 85.16,
+      "unemployment": 6.38,
+      "forex_usd_inr": 80.0,
+      "repo_rate": 6.03,
+      "food_index": 151.52,
+      "credit_growth": 14.24,
+      "fiscal_deficit": 3.68,
+      "iip_growth": 2.91
+    },
+    {
+      "id": 96,
+      "period": "2022-12",
+      "year": 2022,
+      "month": 12,
+      "cpi_inflation": 5.62,
+      "wpi_inflation": 6.08,
+      "fuel_price": 81.44,
+      "unemployment": 6.2,
+      "forex_usd_inr": 76.51,
+      "repo_rate": 5.76,
+      "food_index": 141.96,
+      "credit_growth": 12.84,
+      "fiscal_deficit": 3.66,
+      "iip_growth": 4.1
+    },
+    {
+      "id": 97,
+      "period": "2023-01",
+      "year": 2023,
+      "month": 1,
+      "cpi_inflation": 6.69,
+      "wpi_inflation": 4.72,
+      "fuel_price": 79.28,
+      "unemployment": 6.69,
+      "forex_usd_inr": 79.61,
+      "repo_rate": 5.94,
+      "food_index": 149.47,
+      "credit_growth": 12.08,
+      "fiscal_deficit": 3.8,
+      "iip_growth": 0.57
+    },
+    {
+      "id": 98,
+      "period": "2023-02",
+      "year": 2023,
+      "month": 2,
+      "cpi_inflation": 6.69,
+      "wpi_inflation": 5.23,
+      "fuel_price": 81.25,
+      "unemployment": 6.05,
+      "forex_usd_inr": 80.41,
+      "repo_rate": 5.47,
+      "food_index": 152.47,
+      "credit_growth": 14.69,
+      "fiscal_deficit": 4.04,
+      "iip_growth": 4.57
+    },
+    {
+      "id": 99,
+      "period": "2023-03",
+      "year": 2023,
+      "month": 3,
+      "cpi_inflation": 6.56,
+      "wpi_inflation": 5.03,
+      "fuel_price": 84.03,
+      "unemployment": 6.4,
+      "forex_usd_inr": 77.87,
+      "repo_rate": 6.12,
+      "food_index": 149.74,
+      "credit_growth": 14.01,
+      "fiscal_deficit": 3.92,
+      "iip_growth": 2.35
+    },
+    {
+      "id": 100,
+      "period": "2023-04",
+      "year": 2023,
+      "month": 4,
+      "cpi_inflation": 6.44,
+      "wpi_inflation": 5.57,
+      "fuel_price": 80.83,
+      "unemployment": 5.96,
+      "forex_usd_inr": 81.18,
+      "repo_rate": 5.78,
+      "food_index": 154.18,
+      "credit_growth": 12.82,
+      "fiscal_deficit": 3.74,
+      "iip_growth": 2.07
+    },
+    {
+      "id": 101,
+      "period": "2023-05",
+      "year": 2023,
+      "month": 5,
+      "cpi_inflation": 5.75,
+      "wpi_inflation": 7.6,
+      "fuel_price": 80.13,
+      "unemployment": 8.18,
+      "forex_usd_inr": 80.37,
+      "repo_rate": 5.67,
+      "food_index": 148.35,
+      "credit_growth": 11.76,
+      "fiscal_deficit": 3.97,
+      "iip_growth": 5.29
+    },
+    {
+      "id": 102,
+      "period": "2023-06",
+      "year": 2023,
+      "month": 6,
+      "cpi_inflation": 6.37,
+      "wpi_inflation": 3.87,
+      "fuel_price": 84.07,
+      "unemployment": 6.84,
+      "forex_usd_inr": 79.63,
+      "repo_rate": 6.14,
+      "food_index": 156.56,
+      "credit_growth": 15.01,
+      "fiscal_deficit": 3.25,
+      "iip_growth": 8.33
+    },
+    {
+      "id": 103,
+      "period": "2023-07",
+      "year": 2023,
+      "month": 7,
+      "cpi_inflation": 6.44,
+      "wpi_inflation": 6.19,
+      "fuel_price": 84.29,
+      "unemployment": 6.34,
+      "forex_usd_inr": 81.05,
+      "repo_rate": 5.61,
+      "food_index": 160.62,
+      "credit_growth": 14.69,
+      "fiscal_deficit": 4.06,
+      "iip_growth": 7.15
+    },
+    {
+      "id": 104,
+      "period": "2023-08",
+      "year": 2023,
+      "month": 8,
+      "cpi_inflation": 6.18,
+      "wpi_inflation": 4.15,
+      "fuel_price": 81.86,
+      "unemployment": 6.99,
+      "forex_usd_inr": 83.17,
+      "repo_rate": 5.39,
+      "food_index": 150.48,
+      "credit_growth": 13.58,
+      "fiscal_deficit": 3.48,
+      "iip_growth": 0.94
+    },
+    {
+      "id": 105,
+      "period": "2023-09",
+      "year": 2023,
+      "month": 9,
+      "cpi_inflation": 6.59,
+      "wpi_inflation": 5.2,
+      "fuel_price": 82.2,
+      "unemployment": 6.77,
+      "forex_usd_inr": 80.82,
+      "repo_rate": 5.35,
+      "food_index": 150.65,
+      "credit_growth": 16.52,
+      "fiscal_deficit": 3.76,
+      "iip_growth": 2.4
+    },
+    {
+      "id": 106,
+      "period": "2023-10",
+      "year": 2023,
+      "month": 10,
+      "cpi_inflation": 6.95,
+      "wpi_inflation": 6.63,
+      "fuel_price": 84.87,
+      "unemployment": 6.7,
+      "forex_usd_inr": 81.06,
+      "repo_rate": 5.99,
+      "food_index": 158.75,
+      "credit_growth": 12.16,
+      "fiscal_deficit": 3.62,
+      "iip_growth": 7.23
+    },
+    {
+      "id": 107,
+      "period": "2023-11",
+      "year": 2023,
+      "month": 11,
+      "cpi_inflation": 7.86,
+      "wpi_inflation": 5.73,
+      "fuel_price": 79.2,
+      "unemployment": 7.3,
+      "forex_usd_inr": 80.37,
+      "repo_rate": 5.42,
+      "food_index": 159.76,
+      "credit_growth": 11.49,
+      "fiscal_deficit": 3.59,
+      "iip_growth": 2.43
+    },
+    {
+      "id": 108,
+      "period": "2023-12",
+      "year": 2023,
+      "month": 12,
+      "cpi_inflation": 6.85,
+      "wpi_inflation": 4.73,
+      "fuel_price": 79.55,
+      "unemployment": 7.41,
+      "forex_usd_inr": 80.06,
+      "repo_rate": 6.33,
+      "food_index": 151.86,
+      "credit_growth": 12.76,
+      "fiscal_deficit": 4.08,
+      "iip_growth": 4.34
+    },
+    {
+      "id": 109,
+      "period": "2024-01",
+      "year": 2024,
+      "month": 1,
+      "cpi_inflation": 6.92,
+      "wpi_inflation": 5.08,
+      "fuel_price": 82.17,
+      "unemployment": 6.52,
+      "forex_usd_inr": 82.24,
+      "repo_rate": 5.17,
+      "food_index": 152.77,
+      "credit_growth": 13.75,
+      "fiscal_deficit": 3.76,
+      "iip_growth": 6.28
+    },
+    {
+      "id": 110,
+      "period": "2024-02",
+      "year": 2024,
+      "month": 2,
+      "cpi_inflation": 6.75,
+      "wpi_inflation": 6.36,
+      "fuel_price": 84.15,
+      "unemployment": 6.5,
+      "forex_usd_inr": 80.38,
+      "repo_rate": 6.3,
+      "food_index": 153.83,
+      "credit_growth": 14.2,
+      "fiscal_deficit": 3.93,
+      "iip_growth": 2.5
+    },
+    {
+      "id": 111,
+      "period": "2024-03",
+      "year": 2024,
+      "month": 3,
+      "cpi_inflation": 5.66,
+      "wpi_inflation": 5.12,
+      "fuel_price": 86.2,
+      "unemployment": 6.72,
+      "forex_usd_inr": 81.65,
+      "repo_rate": 5.85,
+      "food_index": 150.08,
+      "credit_growth": 13.49,
+      "fiscal_deficit": 3.85,
+      "iip_growth": 5.19
+    },
+    {
+      "id": 112,
+      "period": "2024-04",
+      "year": 2024,
+      "month": 4,
+      "cpi_inflation": 6.82,
+      "wpi_inflation": 5.99,
+      "fuel_price": 90.48,
+      "unemployment": 5.31,
+      "forex_usd_inr": 81.15,
+      "repo_rate": 5.75,
+      "food_index": 152.29,
+      "credit_growth": 14.39,
+      "fiscal_deficit": 3.96,
+      "iip_growth": 1.6
+    },
+    {
+      "id": 113,
+      "period": "2024-05",
+      "year": 2024,
+      "month": 5,
+      "cpi_inflation": 6.89,
+      "wpi_inflation": 5.86,
+      "fuel_price": 88.53,
+      "unemployment": 5.87,
+      "forex_usd_inr": 82.46,
+      "repo_rate": 5.62,
+      "food_index": 152.45,
+      "credit_growth": 12.01,
+      "fiscal_deficit": 3.89,
+      "iip_growth": 3.44
+    },
+    {
+      "id": 114,
+      "period": "2024-06",
+      "year": 2024,
+      "month": 6,
+      "cpi_inflation": 8.35,
+      "wpi_inflation": 5.26,
+      "fuel_price": 85.18,
+      "unemployment": 7.9,
+      "forex_usd_inr": 82.44,
+      "repo_rate": 5.89,
+      "food_index": 153.9,
+      "credit_growth": 16.06,
+      "fiscal_deficit": 3.62,
+      "iip_growth": 5.75
+    },
+    {
+      "id": 115,
+      "period": "2024-07",
+      "year": 2024,
+      "month": 7,
+      "cpi_inflation": 6.78,
+      "wpi_inflation": 7.8,
+      "fuel_price": 85.88,
+      "unemployment": 8.1,
+      "forex_usd_inr": 83.45,
+      "repo_rate": 5.76,
+      "food_index": 157.34,
+      "credit_growth": 13.79,
+      "fiscal_deficit": 4.08,
+      "iip_growth": 0.98
+    },
+    {
+      "id": 116,
+      "period": "2024-08",
+      "year": 2024,
+      "month": 8,
+      "cpi_inflation": 7.1,
+      "wpi_inflation": 6.47,
+      "fuel_price": 82.65,
+      "unemployment": 6.79,
+      "forex_usd_inr": 81.75,
+      "repo_rate": 6.1,
+      "food_index": 158.92,
+      "credit_growth": 15.61,
+      "fiscal_deficit": 3.78,
+      "iip_growth": 6.07
+    },
+    {
+      "id": 117,
+      "period": "2024-09",
+      "year": 2024,
+      "month": 9,
+      "cpi_inflation": 6.92,
+      "wpi_inflation": 4.1,
+      "fuel_price": 86.3,
+      "unemployment": 7.37,
+      "forex_usd_inr": 82.2,
+      "repo_rate": 5.8,
+      "food_index": 164.69,
+      "credit_growth": 14.46,
+      "fiscal_deficit": 3.58,
+      "iip_growth": 4.93
+    },
+    {
+      "id": 118,
+      "period": "2024-10",
+      "year": 2024,
+      "month": 10,
+      "cpi_inflation": 6.26,
+      "wpi_inflation": 6.12,
+      "fuel_price": 85.57,
+      "unemployment": 7.2,
+      "forex_usd_inr": 81.51,
+      "repo_rate": 5.8,
+      "food_index": 155.0,
+      "credit_growth": 14.65,
+      "fiscal_deficit": 3.81,
+      "iip_growth": 6.36
+    },
+    {
+      "id": 119,
+      "period": "2024-11",
+      "year": 2024,
+      "month": 11,
+      "cpi_inflation": 7.66,
+      "wpi_inflation": 5.38,
+      "fuel_price": 87.92,
+      "unemployment": 9.15,
+      "forex_usd_inr": 82.31,
+      "repo_rate": 5.65,
+      "food_index": 163.43,
+      "credit_growth": 14.84,
+      "fiscal_deficit": 4.2,
+      "iip_growth": 5.55
+    },
+    {
+      "id": 120,
+      "period": "2024-12",
+      "year": 2024,
+      "month": 12,
+      "cpi_inflation": 7.45,
+      "wpi_inflation": 6.77,
+      "fuel_price": 84.1,
+      "unemployment": 7.78,
+      "forex_usd_inr": 83.45,
+      "repo_rate": 5.73,
+      "food_index": 159.14,
+      "credit_growth": 14.67,
+      "fiscal_deficit": 4.07,
+      "iip_growth": 8.41
+    }
+  ]
+}
